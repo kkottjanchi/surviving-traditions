@@ -42,7 +42,7 @@ export default function TimelinePage() {
     {
       date: "2026.03.31-04.02",
       title: t({ ko: "제주 답사", en: "Jeju Field Research", ja: "済州現地調査", zh: "濟州田野調查" }),
-      desc: t({ ko: "영등송별제(4/1) 참관 / 칠머리당 사라봉 / 해녀문화 현장 조사", en: "Yeongdeunggut farewell rite (4/1) / Chilmeridang Sarabong / Haenyeo culture fieldwork", ja: "ヨンドゥングッ送別祭（4/1）参観 / チルモリダン サラボン / 海女文化現地調査", zh: "靈登送別祭（4/1）參觀 / 七頭堂沙羅峰 / 海女文化現場調查" }),
+      desc: t({ ko: "영등송별제(4/1) 참관 / 칠머리당 사라봉 / 해녀박물관 방문", en: "Yeongdeunggut farewell rite (4/1) / Chilmeridang Sarabong / Haenyeo Museum visit", ja: "ヨンドゥングッ送別祭（4/1）参観 / チルモリダン サラボン / 海女博物館訪問", zh: "靈登送別祭（4/1）參觀 / 七頭堂沙羅峰 / 海女博物館參觀" }),
       done: true,
     },
     {

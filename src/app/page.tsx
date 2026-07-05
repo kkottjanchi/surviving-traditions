@@ -16,14 +16,14 @@ const cases = [
   {
     tag: "Jeju, Korea",
     title: {
-      ko: "제주 영등굿과 해녀 문화",
+      ko: "제주 — 칠머리당 영등굿",
       en: "Jeju Yeongdeunggut & Haenyeo Culture",
       ja: "済州ヨンドゥングッと海女文化",
       zh: "濟州靈登祭與海女文化",
     },
     sub: "Chilmeori-dang Yeongdeung-gut",
     body: {
-      ko: "섬이라는 지형이 원형을 보존했다. 해녀의 삶과 영등굿은 분리되지 않는 하나의 생활이었다. 바다에서 일어나는 일이었으니까.",
+      ko: "해녀의 삶과 영등굿은 분리되지 않는 하나의 생활이었다고 이야기된다. 섬이라는 지형은 무엇을 지키고, 무엇을 바꾸었는가.",
       en: "Island geography preserved the original form. The lives of haenyeo and the Yeongdeunggut ritual were inseparable — because it happened at sea.",
       ja: "島という地形が原形を保存した。海女の暮らしとヨンドゥングッは分けられない一つの生活だった。海で起きることだったから。",
       zh: "島嶼地形保存了原始形態。海女的生活與靈登祭是不可分離的一體——因為那是發生在海上的事。",
@@ -34,10 +34,10 @@ const cases = [
   {
     tag: "Okinawa, Japan",
     title: {
-      ko: "오키나와 — 편입된 전통",
-      en: "Okinawa — Incorporated Traditions",
-      ja: "沖縄 — 編入された伝統",
-      zh: "沖繩 — 被編入的傳統",
+      ko: "오키나와 — 국가지정, 그 이후",
+      en: "Okinawa — After National Designation",
+      ja: "沖縄 — 国指定、その後",
+      zh: "沖繩——國家指定之後",
     },
     sub: "琉球 Ryukyu",
     body: {
@@ -52,19 +52,19 @@ const cases = [
   {
     tag: "Taiwan",
     title: {
-      ko: "대만 — 재의례화의 실험",
-      en: "Taiwan — Experiments in Re-ritualization",
-      ja: "台湾 — 再儀礼化の実験",
+      ko: "대만 — 등재되지 않은 전통",
+      en: "Taiwan — Traditions Outside the List",
+      ja: "台湾 — 登録されない伝統",
       zh: "台灣 — 再儀式化的實驗",
     },
     sub: "台灣 Bunun",
     body: {
-      ko: "UNESCO 미가입국. 부눈족 의례가 식민화·강제이주·관광 정책 속에서 '재의례화'를 통해 생존한다. UNESCO가 못 담는 사례를 우리가 담는다.",
+      ko: "UNESCO 미가입국. 부눈족 의례가 식민화·강제이주·관광 정책 속에서 등재 없이 살아남는다. UNESCO가 못 담는 사례를 우리가 담는다.",
       en: "Not a UNESCO member state. Bunun rituals survive through 're-ritualization' amid colonization, forced relocation, and tourism policies. We document what UNESCO cannot.",
       ja: "UNESCO非加盟国。ブヌン族の儀礼は植民地化・強制移住・観光政策の中で「再儀礼化」を通じて生き延びている。UNESCOが扱えない事例を我々が記録する。",
       zh: "非UNESCO會員國。布農族儀式在殖民化、強制遷移和觀光政策中，通過「再儀式化」而存續。我們記錄UNESCO無法涵蓋的案例。",
     },
-    keywords: ["부눈족", "재의례화", "UNESCO 밖", "원주민 주체성"],
+    keywords: ["부눈족", "문화적 번역", "UNESCO 밖", "원주민 주체성"],
     href: "/cases/taiwan",
   },
 ];

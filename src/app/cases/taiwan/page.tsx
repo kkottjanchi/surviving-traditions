@@ -20,10 +20,10 @@ export default function TaiwanPage() {
             </p>
             <h1 className="font-serif text-[clamp(1.8rem,5vw,2.8rem)] text-deep mb-2">
               {t({
-                ko: "대만 — 재의례화의 실험",
-                en: "Taiwan — Experiments in Re-ritualization",
-                ja: "台湾 — 再儀礼化の実験",
-                zh: "台灣——再儀式化的實驗",
+                ko: "대만 — 등재되지 않은 전통",
+                en: "Taiwan — Traditions Outside the List",
+                ja: "台湾 — 登録されない伝統",
+                zh: "台灣——未被列名的傳統",
               })}
             </h1>
             <p className="font-serif italic text-earth mb-8">
@@ -42,22 +42,22 @@ export default function TaiwanPage() {
                     zh: "非UNESCO成員",
                   })}
                 </span>
-                <span className="text-xs px-3 py-1 bg-accent/20 rounded-full text-accent">
+                <span className="text-xs px-3 py-1 bg-sage/20 rounded-full text-sage">
                   {t({
-                    ko: "답사 예정",
-                    en: "Field Visit Planned",
-                    ja: "現地調査予定",
-                    zh: "田野調查預定",
+                    ko: "답사 완료 (2026)",
+                    en: "Field Visit Completed (2026)",
+                    ja: "現地調査完了（2026年）",
+                    zh: "田野調查完成（2026年）",
                   })}
                 </span>
               </div>
               <div className="space-y-4 text-[0.95rem] leading-relaxed font-light text-text/85">
                 <p>
                   {t({
-                    ko: "대만은 유엔/UNESCO 회원국이 아니다. 따라서 UNESCO 무형문화유산 협약의 당사국이 될 수 없고, 공식 등재가 불가능하다. 이것은 이 프로젝트의 핵심적 차별점이다 —",
-                    en: "Taiwan is not a member of the UN/UNESCO. It cannot become a party to the UNESCO Convention on Intangible Cultural Heritage, and official inscription is impossible. This is a core distinction of this project —",
-                    ja: "台湾は国連/UNESCOの加盟国ではない。したがってUNESCO無形文化遺産条約の締約国になることができず、公式登録は不可能だ。これがこのプロジェクトの核心的な差別点だ —",
-                    zh: "台灣並非聯合國/UNESCO成員。因此無法成為UNESCO非物質文化遺產公約的締約方，亦無法進行正式列名。這正是本計畫的核心差異所在——",
+                    ko: "대만은 유엔/UNESCO 회원국이 아니다. 따라서 UNESCO 무형문화유산 협약의 당사국이 될 수 없고, 국제 지위로 인해 공식 등재의 경로가 제약된다. 이것은 이 프로젝트의 핵심적 차별점이다 —",
+                    en: "Taiwan is not a member of the UN/UNESCO. It cannot become a party to the UNESCO Convention on Intangible Cultural Heritage, and its international status constrains the formal pathway to inscription. This is a core distinction of this project —",
+                    ja: "台湾は国連/UNESCOの加盟国ではない。したがってUNESCO無形文化遺産条約の締約国になることができず、国際的地位により公式登録への経路が制約されている。これがこのプロジェクトの核心的な差別点だ —",
+                    zh: "台灣並非聯合國/UNESCO成員。因此無法成為UNESCO非物質文化遺產公約的締約方，其國際地位使正式列名的途徑受到限制。這正是本計畫的核心差異所在——",
                   })}{" "}
                   <strong className="font-medium">
                     {t({
@@ -78,13 +78,61 @@ export default function TaiwanPage() {
                 </p>
                 <p>
                   {t({
-                    ko: "타이퉁의 부눈 부족 레저 농장에서는 의례가 관광 공연으로 재구성되었지만, 단순한 상품화가 아닌 '재의례화(re-ritualization)'를 통해 새로운 아우라를 생성한다. Walter Benjamin의 아우라 상실 개념이 여기서 뒤집힌다.",
-                    en: "At a Bunun tribal leisure farm in Taitung, rituals have been restructured as tourist performances — yet through re-ritualization rather than mere commodification, they generate a new aura. Walter Benjamin's concept of the loss of aura is inverted here.",
-                    ja: "台東のブヌン部族レジャー農場では、儀礼が観光公演として再構成されたが、単なる商品化ではなく「再儀礼化（re-ritualization）」を通じて新しいアウラを生成する。ヴァルター・ベンヤミンのアウラ喪失概念がここで逆転する。",
-                    zh: "在台東的布農部落休閒農場，儀式被重構為觀光表演——但這並非單純的商品化，而是透過「再儀式化（re-ritualization）」生成了新的靈光。班雅明的靈光消逝概念在此被倒轉。",
+                    ko: "타이퉁의 부눈 부족 레저 농장에서 의례는 관광 공연으로 재구성되었다. 왕팅웨이(王廷瑋)는 초기 연구에서 이를 '재의례화(re-ritualization)'로 읽었으나, 이후 문화를 하나의 '올바른' 형태로 고정하는 것 자체가 오히려 소멸을 부를 수 있다는 문제의식으로 나아가고 있다(2026 서면 교신). 이 페이지의 개념은 그 대화를 따라 갱신된다.",
+                    en: "At a Bunun tribal leisure farm in Taitung, rituals have been restructured as tourist performances. Wang Ting-Wei (王廷瑋) first read this as 're-ritualization,' but has since moved toward a different concern: fixing culture into one 'correct' form may itself hasten its disappearance (written correspondence, 2026). The concepts on this page are updated as that conversation continues.",
+                    ja: "台東のブヌン部族レジャー農場では、儀礼が観光公演として再構成された。王廷瑋は初期の研究でこれを「再儀礼化（re-ritualization）」と読んだが、その後、文化を一つの「正しい」形に固定すること自体がかえって消滅を招きうるという問題意識へと進んでいる（2026年書面交信）。このページの概念はその対話とともに更新される。",
+                    zh: "在台東的布農部落休閒農場，儀式被重構為觀光表演。王廷瑋在早期研究中將其解讀為「再儀式化（re-ritualization）」，但此後他的問題意識已轉向：將文化固定為單一「正確」形態，本身可能加速其消逝（2026年書面通信）。本頁的概念將隨這場對話持續更新。",
                   })}
                 </p>
               </div>
+            </div>
+          </FadeIn>
+
+          {/* 현장 관찰 */}
+          <FadeIn delay={0.15}>
+            <div className="bg-white rounded-2xl p-8 shadow-[0_2px_20px_rgba(0,0,0,0.04)] border border-earth/8 mb-8">
+              <h2 className="text-earth font-medium mb-1">
+                {t({
+                  ko: "현장 관찰",
+                  en: "Field Observations",
+                  ja: "現地観察",
+                  zh: "田野觀察",
+                })}
+              </h2>
+              <p className="text-xs text-text/40 mb-6">
+                {t({
+                  ko: "※ 잠정 관찰 — 2026년 답사 기록에 기반하며, 분석 확정 후 갱신됩니다.",
+                  en: "Provisional observations — based on 2026 fieldwork records; updated as analysis is finalized.",
+                  ja: "※ 暫定的観察 — 2026年の現地調査記録に基づき、分析確定後に更新されます。",
+                  zh: "※ 暫定觀察——基於2026年田野調查記錄，分析確定後將更新。",
+                })}
+              </p>
+              <ul className="space-y-4 text-[0.95rem] leading-relaxed font-light text-text/85">
+                <li className="border-l-2 border-sage/60 pl-4">
+                  {t({
+                    ko: "부눈족의 한 공동체는 정부 지원을 거부하고 교회 펀딩으로 독립 운영을 선택했다. 일상과 예술과 교육과 일이 분리되지 않는 통합 공동체로, 법적 제한이 아닌 도덕적·윤리적 제한이 작동한다.",
+                    en: "One Bunun community declined government support, choosing independent operation through church funding. It is an integrated community where daily life, art, education, and work are not separated — governed by moral and ethical constraints rather than legal ones.",
+                    ja: "あるブヌン族の共同体は政府支援を拒み、教会の資金による独立運営を選んだ。日常と芸術と教育と仕事が分離されない統合的共同体であり、法的制限ではなく道徳的・倫理的制限が働いている。",
+                    zh: "一個布農族社群拒絕政府支援，選擇以教會資助獨立運營。這是一個日常、藝術、教育與工作不相分離的整合社群，其運作依循道德倫理約束而非法律限制。",
+                  })}
+                </li>
+                <li className="border-l-2 border-sage/60 pl-4">
+                  {t({
+                    ko: "사냥꾼 학교에서는 바람을 몸으로 느끼는 법을 가르친다. 언어와 문서로 완전히 포착되지 않는 체화된 지식이 몸과 장소와 관계 속에서 전승되고 있다.",
+                    en: "At the hunter school, students learn to feel the wind with their bodies. Embodied knowledge that cannot be fully captured in language or documents is transmitted through bodies, places, and relationships.",
+                    ja: "ハンター学校では、風を体で感じる方法を教える。言語や文書では完全に捉えられない身体化された知識が、体と場所と関係の中で伝承されている。",
+                    zh: "在獵人學校，人們學習用身體感受風。無法完全以語言和文件捕捉的體化知識，正透過身體、場所與關係傳承下去。",
+                  })}
+                </li>
+                <li className="border-l-2 border-sage/60 pl-4">
+                  {t({
+                    ko: "부눈족 예술가이자 드라마터그인 왕팅웨이(王廷瑋, Wang Ting-Wei)에게 드라마터그의 역할은 연구와 번역, 그리고 문화 훼손을 방지하는 일이다.",
+                    en: "For Wang Ting-Wei (王廷瑋), a Bunun artist and dramaturg, the dramaturg’s role is research, translation, and preventing cultural harm.",
+                    ja: "ブヌン族のアーティストでありドラマトゥルクである王廷瑋（Wang Ting-Wei）にとって、ドラマトゥルクの役割とは研究と翻訳、そして文化毀損を防ぐことである。",
+                    zh: "對布農族藝術家暨戲劇顧問王廷瑋（Wang Ting-Wei）而言，戲劇顧問的角色是研究、翻譯，以及防止文化受損。",
+                  })}
+                </li>
+              </ul>
             </div>
           </FadeIn>
 
@@ -183,10 +231,10 @@ export default function TaiwanPage() {
               <ul className="space-y-3 text-sm text-text/70 font-light">
                 <li className="border-l-2 border-accent/40 pl-4">
                   {t({
-                    ko: "'재의례화'는 상품화의 다른 이름인가, 진정한 생존 전략인가?",
-                    en: "Is 're-ritualization' another name for commodification, or a genuine survival strategy?",
-                    ja: "「再儀礼化」は商品化の別名か、真の生存戦略か？",
-                    zh: "「再儀式化」是商品化的另一種名稱，還是真正的生存策略？",
+                    ko: "'재의례화'는 상품화의 다른 이름인가, 생존 전략인가 — 아니면 이미 넘어서야 할 개념인가?",
+                    en: "Is 're-ritualization' another name for commodification, a survival strategy — or a concept already to be moved beyond?",
+                    ja: "「再儀礼化」は商品化の別名か、生存戦略か — それともすでに乗り越えるべき概念か？",
+                    zh: "「再儀式化」是商品化的別名、生存策略——還是已該被超越的概念？",
                   })}
                 </li>
                 <li className="border-l-2 border-accent/40 pl-4">
