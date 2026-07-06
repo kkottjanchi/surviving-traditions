@@ -41,10 +41,10 @@ export default function OkinawaPage() {
               <div className="space-y-4 text-[0.95rem] leading-relaxed font-light text-text/85">
                 <p>
                   {t({
-                    ko: "류큐 왕국(1429-1879)은 독립된 해양 왕국이었다. 1879년 일본에 강제 병합된 이후, 류큐의 궁중 예술인 쿠미오도리는 왕국의 외교 도구에서 민족 정체성의 상징으로 변환되었다.",
-                    en: "The Ryukyu Kingdom (1429–1879) was an independent maritime kingdom. After its forced annexation by Japan in 1879, the royal court art of Kumiodori transformed from a diplomatic tool of the kingdom into a symbol of ethnic identity.",
-                    ja: "琉球王国（1429〜1879年）は独立した海洋王国だった。1879年、日本への強制併合の後、琉球の宮廷芸術である组踊（クミオドリ）は、王国の外交ツールから民族的アイデンティティの象徴へと変容した。",
-                    zh: "琉球王國（1429-1879年）是一個獨立的海洋王國。1879年被日本強制併吞後，琉球宮廷藝術組踊從王國的外交工具，轉化為民族認同的象徵。",
+                    ko: "류큐 왕국(1429-1879)은 독립된 해양 왕국이었다. 1879년 일본에 강제 병합되고 왕국이 사라지자, 궁중 예술이었던 쿠미오도리는 민간 예인들의 몸을 타고 내려와 — 왕국의 외교 도구에서 오늘날 류큐 사람들의 문화이자 정체성의 상징이 되었다.",
+                    en: "The Ryukyu Kingdom (1429–1879) was an independent maritime kingdom. When the kingdom vanished with Japan's forced annexation in 1879, Kumiodori — once a court art — came down through the bodies of ordinary performers: from a diplomatic tool of the kingdom into the living culture and identity of the Ryukyuan people today.",
+                    ja: "琉球王国（1429〜1879年）は独立した海洋王国だった。1879年の強制併合で王国が消えると、宮廷芸術だった组踊（クミオドリ）は民間の芸能者の身体を通して受け継がれ — 王国の外交ツールから、今日の琉球の人々の文化でありアイデンティティの象徴となった。",
+                    zh: "琉球王國（1429-1879年）是一個獨立的海洋王國。1879年被日本強制併吞、王國消失後，曾是宮廷藝術的組踊經由民間藝人的身體傳承下來——從王國的外交工具，成為今日琉球人的文化與認同象徵。",
                   })}
                 </p>
                 <p>
@@ -284,10 +284,10 @@ export default function OkinawaPage() {
                   <strong className="font-medium text-deep">{t({ ko: "쿠미오도리(組踊)", en: "Kumiodori (組踊)", ja: "组踊（クミオドリ）", zh: "組踊" })}</strong>{" "}
                   —{" "}
                   {t({
-                    ko: "18세기 류큐 왕조의 궁중 무용극. 왕조 해체 후에도 예인들이 이어왔고 2010년 UNESCO 등재.",
-                    en: "the royal court dance-drama of the 18th-century Ryukyu dynasty. Performing artists continued it even after the dissolution of the dynasty; inscribed by UNESCO in 2010.",
-                    ja: "18世紀琉球王朝の宮廷舞踊劇。王朝が解体された後も芸人たちが受け継ぎ、2010年にUNESCO登録。",
-                    zh: "18世紀琉球王朝的宮廷舞蹈劇。王朝解體後，藝人們仍繼續傳承，2010年列入聯合國教科文組織名錄。",
+                    ko: "18세기 류큐 왕조의 궁중 무용극으로 태어났다. 왕조가 해체되자 궁중 예인들은 민간으로 흩어져 무대를 이어왔고 — 궁중의 예술은 류큐의 문화가 되었다. 2010년 UNESCO 등재는 그 생존의 결과이지 시작이 아니다.",
+                    en: "born as the court dance-drama of the 18th-century Ryukyu dynasty. When the dynasty dissolved, court performers scattered into civilian life and kept the stage alive — a court art became the culture of Ryukyu. Its 2010 UNESCO inscription is the result of that survival, not its beginning.",
+                    ja: "18世紀琉球王朝の宮廷舞踊劇として生まれた。王朝が解体されると宮廷の芸能者たちは民間に散り、舞台をつないできた — 宮廷の芸術は琉球の文化になった。2010年のUNESCO登録はその生存の結果であって、始まりではない。",
+                    zh: "誕生於18世紀琉球王朝的宮廷舞蹈劇。王朝解體後，宮廷藝人散入民間、延續舞台——宮廷的藝術成為琉球的文化。2010年列入聯合國教科文組織名錄，是這場生存的結果，而非起點。",
                   })}
                 </p>
                 <p className="text-text/60">
