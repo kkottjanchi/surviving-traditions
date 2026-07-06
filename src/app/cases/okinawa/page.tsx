@@ -20,7 +20,7 @@ export default function OkinawaPage() {
               Case Study — Okinawa, Japan
             </p>
             <h1 className="font-serif text-[clamp(1.8rem,5vw,2.8rem)] text-deep mb-2">
-              {t({ ko: "오키나와 — 편입된 전통", en: "Okinawa — Incorporated Traditions", ja: "沖縄 — 編入された伝統", zh: "沖繩 — 被編入的傳統" })}
+              {t({ ko: "오키나와 — 국가지정, 그 이후", en: "Okinawa — After National Designation", ja: "沖縄 — 国指定、その後", zh: "沖繩——國家指定之後" })}
             </h1>
             <p className="font-serif italic text-earth mb-8">
               琉球 Ryukyu · Kumiodori
@@ -33,8 +33,8 @@ export default function OkinawaPage() {
                 <span className="text-xs px-3 py-1 bg-warm rounded-full text-earth">
                   UNESCO ICH 2010
                 </span>
-                <span className="text-xs px-3 py-1 bg-accent/20 rounded-full text-accent">
-                  {t({ ko: "답사 예정", en: "Field Visit Planned", ja: "現地調査予定", zh: "田野調查預定" })}
+                <span className="text-xs px-3 py-1 bg-sage/20 rounded-full text-sage">
+                  {t({ ko: "답사 완료 (2026.05–06)", en: "Field Visit Completed (May–June 2026)", ja: "現地調査完了（2026年5〜6月）", zh: "田野調查完成（2026年5–6月）" })}
                 </span>
               </div>
               <div className="space-y-4 text-[0.95rem] leading-relaxed font-light text-text/85">
@@ -62,6 +62,120 @@ export default function OkinawaPage() {
                     zh: "與濟州的核心差異：濟州是整個社群承載儀式，而沖繩是宮廷這一特定階層負責傳承。生存的主體不同，生存的方式也不同。",
                   })}
                 </p>
+              </div>
+            </div>
+          </FadeIn>
+
+          {/* 현장의 목소리 */}
+          <FadeIn delay={0.15}>
+            <div className="bg-white rounded-2xl p-8 shadow-[0_2px_20px_rgba(0,0,0,0.04)] border border-earth/8 mb-8">
+              <h2 className="text-earth font-medium mb-1">
+                {t({
+                  ko: "현장의 목소리",
+                  en: "Voices from the Field",
+                  ja: "現場の声",
+                  zh: "田野之聲",
+                })}
+              </h2>
+              <p className="text-xs text-text/40 mb-6">
+                {t({
+                  ko: "※ 잠정 인용 — 인터뷰 분석이 진행 중이며, 추가 전사본 수령 후 갱신됩니다. 인용은 연구팀의 번역입니다.",
+                  en: "Provisional quotations — interview analysis is in progress; updated as further transcripts arrive. Quotations are the research team’s translations.",
+                  ja: "※ 暫定引用 — インタビュー分析は進行中であり、追加の書き起こし受領後に更新されます。引用は研究チームによる翻訳です。",
+                  zh: "※ 暫定引用——訪談分析進行中，收到補充逐字稿後將更新。引文為研究團隊翻譯。",
+                })}
+              </p>
+              <div className="space-y-6">
+                <blockquote className="border-l-2 border-sage/60 pl-4">
+                  <p className="font-serif italic text-[0.95rem] leading-relaxed text-text/85">
+                    {t({
+                      ko: "“전쟁 직후 전통을 지켜낸 것은 관객이었습니다”",
+                      en: "“In the immediate aftermath of the war, it was the audience who protected the tradition.”",
+                      ja: "「戦争直後、伝統を守り抜いたのは観客でした」",
+                      zh: "「戰後初期，守住傳統的是觀眾。」",
+                    })}
+                  </p>
+                  <footer className="text-xs text-text/50 mt-2">
+                    {t({
+                      ko: "— 国立劇場おきなわ 예술감독, 2026년 현장 인터뷰",
+                      en: "— Artistic Director, National Theatre Okinawa, field interview, 2026",
+                      ja: "— 国立劇場おきなわ 芸術監督、2026年現地インタビュー",
+                      zh: "— 沖繩國立劇場藝術總監，2026年田野訪談",
+                    })}
+                  </footer>
+                </blockquote>
+                <blockquote className="border-l-2 border-sage/60 pl-4">
+                  <p className="font-serif italic text-[0.95rem] leading-relaxed text-text/85">
+                    {t({
+                      ko: "“국가지정 문화제가 되었다면 막대한 예산을 투입해서 이게 이제 퇴색되지 않도록 사라지지 않도록 이제 현대화시켜야 하는데도 불구하고 아무것도 하지 않았습니다”",
+                      en: "“Once it became a nationally designated cultural property, enormous budgets should have been invested to modernize it so it would not fade or disappear — and yet nothing was done.”",
+                      ja: "「国指定になったのなら、莫大な予算を投じて、色あせないよう、消えないよう現代化すべきだったのに、何もされませんでした」",
+                      zh: "「既然成了國家指定文化財，本應投入龐大預算使其現代化、不致褪色消失——然而什麼都沒有做。」",
+                    })}
+                  </p>
+                  <footer className="text-xs text-text/50 mt-2">
+                    {t({
+                      ko: "— 시모야마 히사시 (연극인·ACO Okinawa), 1972년 국가지정 이후에 대해",
+                      en: "— Hisashi Shimoyama (theatre director, ACO Okinawa), on the years after 1972",
+                      ja: "— 下山久（演劇人・ACO沖縄）、1972年の国指定以降について",
+                      zh: "— 下山久（劇場人・ACO沖繩），談1972年國家指定之後",
+                    })}
+                  </footer>
+                </blockquote>
+                <blockquote className="border-l-2 border-sage/60 pl-4">
+                  <p className="font-serif italic text-[0.95rem] leading-relaxed text-text/85">
+                    {t({
+                      ko: "“마을 사람들이 관객이 되어야만 의미가 있는 것이기 때문에 — 국립극장이 대신할 수 없다”",
+                      en: "“It has meaning only when the villagers themselves become the audience — the National Theatre cannot take their place.”",
+                      ja: "「村の人々が観客になってこそ意味があるものだから — 国立劇場が代わることはできない」",
+                      zh: "「唯有村民成為觀眾才有意義——國立劇場無法取而代之。」",
+                    })}
+                  </p>
+                  <footer className="text-xs text-text/50 mt-2">
+                    {t({
+                      ko: "— 오키나와 현장 인터뷰(보유 전사본 미확인 — 확인 중), 마을 후계자 단절 문제에 대해",
+                      en: "— Okinawa field interview (not yet located in transcripts — being verified), on the loss of successors",
+                      ja: "— 沖縄現地インタビュー（書き起こし未確認）、村落の後継者断絶の問題について",
+                      zh: "— 沖繩田野訪談（逐字稿未確認），談村落後繼者斷絕的問題",
+                    })}
+                  </footer>
+                </blockquote>
+                <blockquote className="border-l-2 border-sage/60 pl-4">
+                  <p className="font-serif italic text-[0.95rem] leading-relaxed text-text/85">
+                    {t({
+                      ko: "“말만으로는 한계가 있다. 실제로 해서 보여주는 것, 몸을 써서 가르치는 것이 필요하다”",
+                      en: "“Words alone have their limits. You must actually do it and show it — teach with the body.”",
+                      ja: "「言葉だけでは限界がある。実際にやって見せること、体を使って教えることが必要だ」",
+                      zh: "「僅憑言語有其極限。必須親身示範，用身體去教。」",
+                    })}
+                  </p>
+                  <footer className="text-xs text-text/50 mt-2">
+                    {t({
+                      ko: "— 오키나와 현장 인터뷰(보유 전사본 미확인 — 확인 중), 춤 수련 경험에 대해",
+                      en: "— Okinawa field interview (not yet located in transcripts — being verified), on training in dance",
+                      ja: "— 沖縄現地インタビュー（書き起こし未確認）、踊りの修練経験について",
+                      zh: "— 沖繩田野訪談（逐字稿未確認），談舞蹈修練經驗",
+                    })}
+                  </footer>
+                </blockquote>
+                <blockquote className="border-l-2 border-sage/60 pl-4">
+                  <p className="font-serif italic text-[0.95rem] leading-relaxed text-text/85">
+                    {t({
+                      ko: "“이거는 개인의 힘, 민간의 힘 — 하지만 무한하지 않으니까 지나면 사라질 수도 있어요”",
+                      en: "“This is the strength of individuals, of the private sphere — but it is not infinite, so in time it may disappear.”",
+                      ja: "「これは個人の力、民間の力 — でも無限ではないから、いつか消えてしまうかもしれません」",
+                      zh: "「這是個人的力量、民間的力量——但它並非無限，時日一過也可能消失。」",
+                    })}
+                  </p>
+                  <footer className="text-xs text-text/50 mt-2">
+                    {t({
+                      ko: "— 시모야마 히사시 (연극인·ACO Okinawa)",
+                      en: "— Hisashi Shimoyama (theatre director, ACO Okinawa)",
+                      ja: "— 下山久（演劇人・ACO沖縄）",
+                      zh: "— 下山久（劇場人・ACO沖繩）",
+                    })}
+                  </footer>
+                </blockquote>
               </div>
             </div>
           </FadeIn>
@@ -136,6 +250,14 @@ export default function OkinawaPage() {
               <h2 className="text-earth font-medium mb-4">
                 {t({ ko: "예술의 생존", en: "Survival of the Arts", ja: "芸術の生存", zh: "藝術的生存" })}
               </h2>
+              <p className="text-xs text-text/40 mb-4">
+                {t({
+                  ko: "※ 아래 배경 서술은 문헌·현장 재확인 중인 일반 정보이며, 확정 서술이 아닙니다.",
+                  en: "Background notes below are general information under verification — not settled statements.",
+                  ja: "※ 以下の背景記述は文献・現地で再確認中の一般情報であり、確定した記述ではありません。",
+                  zh: "※ 以下背景敘述為文獻與田野再確認中的一般資訊，並非定論。",
+                })}
+              </p>
               <div className="space-y-4 text-[0.95rem] leading-relaxed font-light text-text/85">
                 <p>
                   <strong className="font-medium text-deep">{t({ ko: "에이사(エイサー)", en: "Eisa (エイサー)", ja: "エイサー", zh: "艾薩舞（エイサー）" })}</strong>{" "}

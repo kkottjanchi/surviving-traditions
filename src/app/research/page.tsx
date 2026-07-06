@@ -284,18 +284,18 @@ export default function ResearchPage() {
                 </p>
                 <h3 className="text-deep font-medium">
                   {t({
-                    ko: "제주 — 칠머리당 영등굿 + 해녀 문화",
-                    en: "Jeju — Chilmeori-dang Yeongdeunggut + Haenyeo Culture",
-                    ja: "済州 — チルメオリダン・ヨンドゥングッ＋海女文化",
-                    zh: "濟州——七梅里堂靈登祭＋海女文化",
+                    ko: "제주 — 칠머리당 영등굿",
+                    en: "Jeju — Chilmeori-dang Yeongdeunggut",
+                    ja: "済州 — チルメオリダン・ヨンドゥングッ",
+                    zh: "濟州——七梅里堂靈登祭",
                   })}
                 </h3>
                 <p className="text-sm text-text/60 font-light mt-2">
                   {t({
-                    ko: "UNESCO 2009/2016 등재. 정착형 생존. 섬이라는 지형이 원형을 보존. 제도화 전/후 비교.",
-                    en: "UNESCO 2009/2016. Sedentary survival. Island geography preserved the original form. Comparison before/after institutionalization.",
-                    ja: "UNESCO2009/2016年登録。定着型生存。島という地形が原形を保存。制度化前後の比較。",
-                    zh: "UNESCO 2009/2016年登錄。定居型生存。島嶼地形保存原始形態。制度化前後比較。",
+                    ko: "UNESCO 2009 등재. 정착형 생존. 제도화 전/후 비교 — 섬이라는 지형이 무엇을 지켰는지는 열린 질문.",
+                    en: "UNESCO 2009. Sedentary survival. Comparison before/after institutionalization — what the island's geography protected remains an open question.",
+                    ja: "UNESCO2009年登録。定着型生存。制度化前後の比較 — 島という地形が何を守ったのかは開かれた問い。",
+                    zh: "UNESCO 2009年登錄。定居型生存。制度化前後比較——島嶼地形守住了什麼仍是開放問題。",
                   })}
                 </p>
               </Link>
@@ -342,10 +342,10 @@ export default function ResearchPage() {
                 </p>
                 <h3 className="text-deep font-medium">
                   {t({
-                    ko: "대만 — 부눈족 의례의 재의례화",
-                    en: "Taiwan — Re-ritualization of Bunun Ceremonies",
-                    ja: "台湾 — ブヌン族の儀礼の再儀礼化",
-                    zh: "台灣——布農族儀式的再儀式化",
+                    ko: "대만 — 부눈족 의례의 무대화",
+                    en: "Taiwan — Bunun Rituals on Stage",
+                    ja: "台湾 — ブヌン族の儀礼の舞台化",
+                    zh: "台灣——布農族儀式的舞台化",
                   })}
                 </h3>
                 <p className="text-sm text-text/60 font-light mt-2">
