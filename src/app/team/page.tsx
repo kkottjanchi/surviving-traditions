@@ -64,10 +64,10 @@ export default function TeamPage() {
       role: t({ ko: "전통예술 / 풍물", en: "Traditional Arts / Pungmul", ja: "伝統芸術・プンムル", zh: "傳統藝術 / 農樂" }),
       affiliation: t({ ko: "풍물 교육 15년", en: "15 years of Pungmul education", ja: "プンムル教育15年", zh: "農樂教育15年" }),
       description: t({
-        ko: "현장에서 전통예술의 저변이 줄어드는 것을 직접 목격해온 교육자. \"형태라도 남아줘야 한다\" — 확장론의 관점에서 생존을 본다.",
-        en: "An educator who has directly witnessed the shrinking base of traditional arts in the field. \"The form must survive at least\" — views survival from an expansionist perspective.",
-        ja: "現場で伝統芸術の裾野が縮小していくのを直接目撃してきた教育者。「形だけでも残らなければ」— 拡張論の観点から生存を見る。",
-        zh: "親眼目睹傳統藝術根基縮減的教育者。「至少形式要留存」—從擴張論的視角看待生存。",
+        ko: "풍물 교육 15년, 꼭두각시놀음 이수자. 현장에서 전통예술 저변의 변화를 지켜봐 온 교육자의 눈으로 전승을 본다.",
+        en: "Fifteen years of Pungmul education; certified transmitter of Kkokdugaksi Noreum. Sees transmission through the eyes of an educator who has watched the field change.",
+        ja: "プンムル教育15年、コクドゥガクシノルム履修者。現場の変化を見つめてきた教育者の目で伝承を見る。",
+        zh: "農樂教育15年，木偶戲履修者。以長期觀察現場變化的教育者之眼看待傳承。",
       }),
     },
     {
@@ -76,10 +76,10 @@ export default function TeamPage() {
       role: t({ ko: "배우", en: "Actor", ja: "俳優", zh: "演員" }),
       affiliation: "4COP",
       description: t({
-        ko: "\"비주류를 제거해야 정체성이 생긴다\" — 축소론의 관점. 남사당이 여섯 가지로 지정된 순간 비주류가 제거됐고 오히려 정체성이 강화됐다고 본다.",
-        en: "\"Identity emerges only when the marginal is removed\" — a reductionist perspective. Sees that when Namsadang was designated as six forms, the marginal was removed and identity was paradoxically strengthened.",
-        ja: "「傍流を除去してこそアイデンティティが生まれる」— 縮小論の観点。男寺堂が六つに指定された瞬間に傍流が除去され、むしろアイデンティティが強化されたと見る。",
-        zh: "「去除非主流才能形成認同」—縮小論視角。認為男寺黨被指定為六種時，非主流被排除，認同感反而強化。",
+        ko: "배우·연출. 대만·오키나와 현장 인터뷰를 함께 진행했다. 무대 언어의 관점에서 전승 현장을 기록한다.",
+        en: "Actor and director. Co-conducted field interviews in Taiwan and Okinawa. Documents sites of transmission through the language of the stage.",
+        ja: "俳優・演出。台湾・沖縄の現地インタビューを共に行った。舞台の言語の観点から伝承の現場を記録する。",
+        zh: "演員・導演。共同進行台灣、沖繩的田野訪談。以舞台語言的視角記錄傳承現場。",
       }),
     },
     {

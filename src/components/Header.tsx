@@ -13,7 +13,6 @@ const navItems = [
   { href: "/support", label: "Support" },
   { href: "/team", label: "Team" },
   { href: "/publications", label: "Publications" },
-  { href: "/board", label: "Board" },
   { href: "/join", label: "Join" },
 ];
 

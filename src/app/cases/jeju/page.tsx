@@ -36,7 +36,7 @@ export default function JejuPage() {
             <div className="bg-white rounded-2xl p-8 shadow-[0_2px_20px_rgba(0,0,0,0.04)] border border-earth/8 mb-8">
               <div className="flex flex-wrap gap-2 mb-4">
                 <span className="text-xs px-3 py-1 bg-warm rounded-full text-earth">
-                  UNESCO ICH 2009, 2016
+                  UNESCO ICH 2009
                 </span>
                 <span className="text-xs px-3 py-1 bg-sage/20 rounded-full text-sage">
                   {t({
@@ -50,26 +50,26 @@ export default function JejuPage() {
               <div className="space-y-4 text-[0.95rem] leading-relaxed font-light text-text/85">
                 <p>
                   {t({
-                    ko: "해녀의 삶과 영등굿은 분리되지 않는 하나의 생활이었다고 이야기된다. 섬이라는 지형은 무엇을 지켰고, 무엇을 바꾸었는가 — 이 연구는 그것을 단정하지 않고 현장에서 묻는다.",
-                    en: "The life of Haenyeo and Yeongdeunggut are said to have been inseparable — one integrated way of life. What did the island's geography protect, and what did it change? This research does not assume the answer; it asks in the field.",
-                    ja: "海女の暮らしとヨンドゥングッは切り離せない一つの生活だったと語られる。島という地形は何を守り、何を変えたのか — この研究はそれを断定せず、現場で問う。",
-                    zh: "海女的生活與靈登祭曾被視為不可分割的整體。島嶼的地形守住了什麼、又改變了什麼——本研究不予斷言，而是在田野中追問。",
+                    ko: "영등굿은 바다에서 일하는 사람들의 삶과 분리되지 않는 생활이었다고 이야기된다. 섬이라는 지형은 무엇을 지켰고, 무엇을 바꾸었는가 — 이 연구는 그것을 단정하지 않고 현장에서 묻는다.",
+                    en: "Yeongdeunggut is said to have been inseparable from the lives of those who work at sea — one integrated way of life. What did the island's geography protect, and what did it change? This research does not assume the answer; it asks in the field.",
+                    ja: "ヨンドゥングッは海で働く人々の暮らしと切り離せない一つの生活だったと語られる。島という地形は何を守り、何を変えたのか — この研究はそれを断定せず、現場で問う。",
+                    zh: "靈登祭曾與在海上勞作者的生活不可分割。島嶼的地形守住了什麼、又改變了什麼——本研究不予斷言，而是在田野中追問。",
                   })}
                 </p>
                 <p>
                   {t({
-                    ko: "그러나 해녀가 줄어들면, 굿은 형식으로만 남는가? 별거 아닌 하루에 '나 이곳 사람이구나'를 느끼게 해주는 것 — 그것이 전통 앞에 '예술'이 붙는 이유일 수 있다.",
-                    en: "But if the Haenyeo dwindle, does the gut survive only as form? What makes an ordinary day feel like 'I belong here' — that may be exactly why 'art' is placed before 'tradition.'",
-                    ja: "しかし海女が減れば、グッは形式としてのみ残るのか？何でもない一日に「ここの人間なんだな」と感じさせるもの — それが伝統の前に「芸術」がつく理由かもしれない。",
-                    zh: "但若海女日益減少，祭儀是否只剩形式？讓平凡的一天感受到「我是這裡的人」——這或許正是「藝術」冠於「傳統」之前的緣由。",
+                    ko: "그러나 바다의 생업이 줄어들면, 굿은 형식으로만 남는가? 별거 아닌 하루에 '나 이곳 사람이구나'를 느끼게 해주는 것 — 그것이 전통 앞에 '예술'이 붙는 이유일 수 있다.",
+                    en: "But as livelihoods at sea dwindle, does the gut survive only as form? What makes an ordinary day feel like 'I belong here' — that may be exactly why 'art' is placed before 'tradition.'",
+                    ja: "しかし海の生業が減れば、グッは形式としてのみ残るのか？何でもない一日に「ここの人間なんだな」と感じさせるもの — それが伝統の前に「芸術」がつく理由かもしれない。",
+                    zh: "但當海上的生計日益減少，祭儀是否只剩形式？讓平凡的一天感受到「我是這裡的人」——這或許正是「藝術」冠於「傳統」之前的緣由。",
                   })}
                 </p>
                 <p>
                   {t({
-                    ko: "칠머리당 영등굿은 2009년 유네스코 인류무형문화유산 대표목록에, 제주 해녀 문화는 2016년에 등재되었다. 두 요소는 같은 바다, 같은 공동체에서 나왔지만 서로 다른 시점에 제도화되었다. 이 시차가 만들어낸 변화는 아직 열려 있는 질문이다 — 이 연구의 1차 초점은 칠머리당 영등굿이다.",
-                    en: "Chilmeori-dang Yeongdeunggut was inscribed on the UNESCO Representative List in 2009, and Jeju Haenyeo Culture in 2016. Both elements emerged from the same sea and community, yet were institutionalized at different moments. What that gap has produced remains an open question — the primary focus of this research is Chilmeori-dang Yeongdeunggut.",
-                    ja: "チルメオリダン・ヨンドゥングッは2009年にユネスコ無形文化遺産代表一覧に、済州の海女文化は2016年に登録された。二つの要素は同じ海、同じ共同体から生まれたが、異なる時点で制度化された。この時差が生み出した変化はまだ開かれた問いである — 本研究の第一の焦点はチルメオリダン・ヨンドゥングッだ。",
-                    zh: "七梅里堂靈登祭於2009年列入UNESCO人類非物質文化遺產代表名錄，濟州海女文化於2016年列入。兩者同出一片海、同屬一個社群，卻在不同時間點被制度化。這一時差帶來的變化仍是開放的問題——本研究的首要焦點是七梅里堂靈登祭。",
+                    ko: "칠머리당 영등굿은 1986년 국가 지정을, 2009년 유네스코 인류무형문화유산 등재를 거쳤다. 지정과 등재 전후로 공동체의 전승 방식은 어떻게 달라졌는가 — 이것이 이 연구의 1차 질문이다.",
+                    en: "Chilmeori-dang Yeongdeunggut received national designation in 1986 and UNESCO inscription in 2009. How did the community's modes of transmission change before and after — this is the primary question of this research.",
+                    ja: "チルメオリダン・ヨンドゥングッは1986年に国指定を、2009年にユネスコ無形文化遺産登録を経た。指定と登録の前後で共同体の伝承方式はどう変わったのか — これが本研究の第一の問いである。",
+                    zh: "七梅里堂靈登祭於1986年獲國家指定，2009年列入UNESCO人類非物質文化遺產名錄。指定與列名前後，社群的傳承方式如何改變——這是本研究的首要問題。",
                   })}
                 </p>
               </div>
@@ -212,11 +212,6 @@ export default function JejuPage() {
                 title="Jeju Chilmeoridang Yeongdeunggut (2009)"
                 url="https://ich.unesco.org/en/RL/jeju-chilmeoridang-yeongdeunggut-00187"
               />
-              <UnescoDive
-                elementId="01068"
-                title="Culture of Jeju Haenyeo — Women Divers (2016)"
-                url="https://ich.unesco.org/en/RL/culture-of-jeju-haenyeo-women-divers-01068"
-              />
             </div>
           </FadeIn>
 
@@ -234,18 +229,18 @@ export default function JejuPage() {
               <ul className="space-y-3 text-sm text-text/70 font-light">
                 <li className="border-l-2 border-accent/40 pl-4">
                   {t({
-                    ko: "한국 근현대사가 제주 영등굿 문화에 직접 영향을 미치지 않았을 수 있다 — 이 가설은 유효한가?",
-                    en: "Korea's modern history may not have directly affected Jeju's Yeongdeunggut culture — it happened out at sea. Is this hypothesis valid?",
-                    ja: "韓国の近現代史が済州のヨンドゥングッ文化に直接影響を与えなかったかもしれない — 海で起きていたことだったから。この仮説は有効か？",
-                    zh: "韓國近現代史或許未曾直接影響濟州靈登祭文化——因為那是發生在海上的事。這一假說是否成立？",
+                    ko: "4·3 이후 영등굿은 어떻게 이어졌는가?",
+                    en: "How did Yeongdeunggut continue after the Jeju 4·3?",
+                    ja: "4・3以後、ヨンドゥングッはどのように受け継がれたのか？",
+                    zh: "四三事件之後，靈登祭如何延續？",
                   })}
                 </li>
                 <li className="border-l-2 border-accent/40 pl-4">
                   {t({
-                    ko: "해녀가 줄어드는 것과 영등굿의 형식화는 어떤 관계인가?",
-                    en: "What is the relationship between the declining number of Haenyeo and the formalization of Yeongdeunggut?",
-                    ja: "海女の減少とヨンドゥングッの形式化はどのような関係にあるか？",
-                    zh: "海女人數減少與靈登祭形式化之間存在怎樣的關係？",
+                    ko: "공식 제도 밖에서도 전승이 이루어지고 있는가?",
+                    en: "Is transmission also taking place outside formal institutions?",
+                    ja: "公式の制度の外でも伝承は行われているのか？",
+                    zh: "在官方制度之外，傳承是否仍在進行？",
                   })}
                 </li>
                 <li className="border-l-2 border-accent/40 pl-4">

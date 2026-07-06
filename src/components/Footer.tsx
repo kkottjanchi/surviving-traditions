@@ -41,6 +41,7 @@ export default function Footer() {
           })}
         </p>
         <p>Arts Council Korea International Cooperation Network</p>
+        <p>Directed &amp; researched by 최샘이 SEMI CHOI · 4COP Research Team</p>
       </div>
     </footer>
   );

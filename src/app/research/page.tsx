@@ -28,7 +28,7 @@ export default function ResearchPage() {
     },
     {
       author: "Christine Rosen",
-      work: "The Extinction of Experience (2008)",
+      work: "The Extinction of Experience (2024)",
       point: t({
         ko: "직접 경험이 사라지면 존재 방식 자체를 잃는다. 몸으로 받고, 감각으로 느끼고, 타인과 부딪히는 것이 인간으로 존재하는 방식이다.",
         en: "When direct experience disappears, we lose the very way of being. Receiving with the body, feeling with the senses, and colliding with others — this is the way of being human.",
@@ -68,10 +68,10 @@ export default function ResearchPage() {
         zh: "非物質文化遺產保護公約——從「遺產」到「活態遺產」的轉換。然而登錄過程本身卻產生固定傳統的悖論。",
       }),
       connection: t({
-        ko: "영등굿(2009), 해녀(2016), 쿠미오도리(2010) 등재 — 등재 전후 비교의 기준점",
-        en: "Yeongdeunggut (2009), Haenyeo (2016), Kumiodori (2010) inscriptions — baseline for before/after comparison.",
-        ja: "ヨンドゥングッ（2009年）、海女（2016年）、组踊（2010年）登録——登録前後比較の基準点。",
-        zh: "靈登祭（2009）、海女（2016）、組踊（2010）登錄——登錄前後比較的基準點。",
+        ko: "칠머리당영등굿(2009)·구미오도리(2010) 등재 — 등재 전후 비교의 기준점",
+        en: "Chilmeoridang Yeongdeunggut (2009) and Kumiodori (2010) inscriptions — baseline for before/after comparison.",
+        ja: "チルモリダンヨンドゥングッ（2009年）・组踊（2010年）登録——登録前後比較の基準点。",
+        zh: "靈登祭（2009）・組踊（2010）登錄——登錄前後比較的基準點。",
       }),
     },
     {
@@ -84,10 +84,10 @@ export default function ResearchPage() {
         zh: "儀式是將社群從日常中分離、再重新結合的過程。邊限性（liminality）的體驗維繫著社群。",
       }),
       connection: t({
-        ko: "영등굿·부눈족 의례가 공동체를 '되살리는' 메커니즘 분석의 틀",
-        en: "Framework for analyzing the mechanism by which Yeongdeunggut and Bunun rituals 'revive' communities.",
-        ja: "ヨンドゥングッ・ブヌン族の儀礼がコミュニティを「蘇らせる」メカニズム分析の枠組み。",
-        zh: "分析靈登祭・布農族儀式「復活」社群機制的框架。",
+        ko: "영등굿·류큐 예능·부눈족 의례가 공동체를 '되살리는' 메커니즘 분석의 틀",
+        en: "Framework for analyzing how Yeongdeunggut, Ryukyuan performing arts, and Bunun rituals 'revive' communities.",
+        ja: "ヨンドゥングッ・琉球芸能・ブヌン族の儀礼がコミュニティを「蘇らせる」メカニズム分析の枠組み。",
+        zh: "分析靈登祭・琉球藝能・布農族儀式「復活」社群機制的框架。",
       }),
     },
   ];
@@ -142,10 +142,10 @@ export default function ResearchPage() {
                   </span>{" "}
                   —{" "}
                   {t({
-                    ko: "식민화, 근대화, 정책, 유네스코 무형문화유산 보호 협약(2003), 국가무형유산법",
-                    en: "Colonization, modernization, policy, UNESCO Convention for the Safeguarding of Intangible Cultural Heritage (2003), National Intangible Heritage Act",
-                    ja: "植民地化、近代化、政策、ユネスコ無形文化遺産保護条約（2003年）、国家無形遺産法",
-                    zh: "殖民化、現代化、政策、聯合國教科文組織非物質文化遺產保護公約（2003年）、國家無形遺產法",
+                    ko: "식민화, 근대화, 관광 정책, 그리고 각국의 문화유산 법제 — 한국 「무형유산의 보전 및 진흥에 관한 법률」, 일본 「문화재보호법」, 대만 「문화자산보존법」 — 와 유네스코 무형문화유산 보호협약(2003). 이 연구에서 '제도'란 이 법·협약과 지정·등재·지원의 운영 체계를 말합니다",
+                    en: "Colonization, modernization, tourism policy, and each country's heritage legislation — Korea's Act on the Safeguarding and Promotion of Intangible Cultural Heritage, Japan's Law for the Protection of Cultural Properties, Taiwan's Cultural Heritage Preservation Act — together with the UNESCO 2003 Convention. In this research, 'institution' means these laws and conventions and their systems of designation, inscription, and support",
+                    ja: "植民地化、近代化、観光政策、そして各国の文化遺産法制 — 韓国「無形遺産の保全及び振興に関する法律」、日本「文化財保護法」、台湾「文化資産保存法」 — とユネスコ無形文化遺産保護条約（2003年）。本研究で「制度」とは、これらの法・条約と指定・登録・支援の運営体系を指します",
+                    zh: "殖民化、現代化、觀光政策，以及各國的文化遺產法制——韓國《無形遺產保存及振興法》、日本《文化財保護法》、台灣《文化資產保存法》——與聯合國教科文組織2003年公約。本研究所稱「制度」，指這些法律、公約及其指定、登錄、支援的運作體系",
                   })}
                 </p>
                 <p>
@@ -202,10 +202,10 @@ export default function ResearchPage() {
               </p>
               <p className="text-[0.95rem] leading-relaxed font-light text-text/85">
                 {t({
-                  ko: "제도가 들어오면서 공동체가 축적해온 몸의 감각·상호부조 규칙·위험 대응 습관이 지워지는 현상. 직접 경험이 사라지면, 단순히 불편함을 잃는 게 아니라 존재 방식 자체를 잃는다. 전통예술의 소멸은 과거가 사라지는 게 아니라, 우리 모두가 소멸할 방식의 예고편이다.",
-                  en: "The phenomenon in which the bodily senses, mutual-aid rules, and risk-management habits accumulated by communities are erased as institutions arrive. When direct experience disappears, it is not merely inconvenience that is lost — the very mode of being is lost. The extinction of traditional arts is not the disappearance of the past; it is a preview of how we all will perish.",
-                  ja: "制度が入ることで、コミュニティが積み上げてきた身体の感覚・相互扶助のルール・危機対応の習慣が消される現象。直接経験が消えると、単に不便さを失うのではなく、存在の方法そのものを失う。伝統芸術の消滅は、過去が消えることではなく、私たち全員が消滅する方式の予告編だ。",
-                  zh: "隨著制度進入，社群積累的身體感覺、互助規則、危機應對習慣被抹去的現象。當直接體驗消失，失去的不僅是不便，而是存在方式本身。傳統藝術的消滅不是過去的消失，而是我們所有人消滅方式的預告。",
+                  ko: "'경험의 멸종(extinction of experience)'은 로버트 마이클 파일(Pyle, 1993)이 제안하고 소가·개스턴(Soga & Gaston, 2016)이 정식화한 개념입니다 — 자연·문화와의 직접 경험 기회가 줄어들면 경험 자체가 다음 세대에서 사라지고, 그 상실이 다시 무관심을 낳는 악순환. 크리스틴 로즌(Rosen, 2024)은 이를 몸의 직접 경험이 사라지는 문제로 확장했습니다. 이 연구는 이 개념을 무형유산에 적용해 봅니다: 제도화 이후 공동체의 몸의 감각·상호부조·전승의 습관은 어떻게 달라지는가 — 이것은 우리가 검증하려는 가설이지, 확정된 정의가 아닙니다.",
+                  en: "'Extinction of experience' is a concept proposed by Robert Michael Pyle (1993) and formalized by Soga & Gaston (2016): as opportunities for direct experience of nature and culture shrink, the experience itself disappears in the next generation, and that loss breeds further indifference. Christine Rosen (2024) extended it to the disappearance of direct bodily experience. This research applies the concept to intangible heritage: how do a community's bodily senses, mutual aid, and habits of transmission change after institutionalization? This is a hypothesis we are testing — not a settled definition.",
+                  ja: "「経験の絶滅（extinction of experience）」は、パイル（Pyle, 1993）が提唱し、ソガ＆ガストン（Soga & Gaston, 2016）が定式化した概念です — 自然や文化との直接経験の機会が減ると、経験そのものが次世代で消え、その喪失がさらなる無関心を生む悪循環。ローゼン（Rosen, 2024）はこれを身体の直接経験の消失へと拡張しました。本研究はこの概念を無形遺産に適用してみます：制度化以降、共同体の身体感覚・相互扶助・伝承の習慣はどう変わるのか — これは検証しようとする仮説であり、確定した定義ではありません。",
+                  zh: "「經驗的滅絕（extinction of experience）」是派爾（Pyle, 1993）提出、Soga與Gaston（2016）定式化的概念——當與自然、文化直接接觸的機會減少，經驗本身將在下一代消失，而這種喪失又滋生更多冷漠。羅森（Rosen, 2024）將其擴展至身體直接經驗的消失。本研究嘗試將此概念應用於無形遺產：制度化之後，社群的身體感覺、互助與傳承習慣如何改變？這是我們正在檢驗的假說，而非定論。",
                 })}
               </p>
             </div>
@@ -224,10 +224,10 @@ export default function ResearchPage() {
               </h2>
               <p className="text-sm text-earth mb-4">
                 {t({
-                  ko: "Archaeology of the Senses — 방법론",
-                  en: "Archaeology of the Senses — Methodology",
-                  ja: "Archaeology of the Senses — 方法論",
-                  zh: "Archaeology of the Senses — 方法論",
+                  ko: "Archaeology of the Senses — 프로젝트의 렌즈",
+                  en: "Archaeology of the Senses — The Project's Lens",
+                  ja: "Archaeology of the Senses — プロジェクトのレンズ",
+                  zh: "Archaeology of the Senses — 計畫的視角",
                 })}
               </p>
               <div className="space-y-3 text-[0.95rem] leading-relaxed font-light text-text/85">
@@ -249,10 +249,10 @@ export default function ResearchPage() {
                 </p>
                 <p className="text-sm text-text/60">
                   {t({
-                    ko: "직접 만남, 실연 참여, 역사적 맥락 분석, 관광화/보존의 이중성 포착, 소수 언어(류큐어·제주어) 기록.",
-                    en: "Direct encounters, participation in live performances, historical context analysis, capturing the duality of touristification and preservation, documentation of minority languages (Ryukyuan, Jeju dialect).",
-                    ja: "直接の出会い、実演参加、歴史的背景分析、観光化/保存の二重性の把握、少数言語（琉球語・済州語）の記録。",
-                    zh: "直接相遇、參與實演、歷史背景分析、捕捉觀光化/保存的雙重性、少數語言（琉球語・濟州語）記錄。",
+                    ko: "연구 방법은 감각 민족지학(Pink, 2009)과 구성주의적 근거이론(Charmaz, 2014)입니다. 직접 만남, 실연 참여, 역사적 맥락 분석, 관광화/보존의 이중성 포착, 소수 언어(류큐어·제주어) 기록.",
+                    en: "Our research methods are sensory ethnography (Pink, 2009) and constructivist grounded theory (Charmaz, 2014). Direct encounters, participation in live performances, historical context analysis, capturing the duality of touristification and preservation, documentation of minority languages (Ryukyuan, Jeju dialect).",
+                    ja: "研究方法は感覚民族誌（Pink, 2009）と構成主義的グラウンデッド・セオリー（Charmaz, 2014）です。直接の出会い、実演参加、歴史的背景分析、観光化/保存の二重性の把握、少数言語（琉球語・済州語）の記録。",
+                    zh: "研究方法為感官民族誌（Pink, 2009）與建構主義扎根理論（Charmaz, 2014）。直接相遇、參與實演、歷史背景分析、捕捉觀光化/保存的雙重性、少數語言（琉球語・濟州語）記錄。",
                   })}
                 </p>
               </div>
@@ -313,18 +313,18 @@ export default function ResearchPage() {
                 </p>
                 <h3 className="text-deep font-medium">
                   {t({
-                    ko: "오키나와 — 쿠미오도리 (궁중 음악극)",
-                    en: "Okinawa — Kumiodori (Royal Court Music Drama)",
-                    ja: "沖縄 — 组踊（クミオドリ）（宮廷音楽劇）",
-                    zh: "沖繩——組踊（宮廷音樂劇）",
+                    ko: "오키나와 — 구미오도리와 류큐 예능",
+                    en: "Okinawa — Kumiodori and Ryukyuan Performing Arts",
+                    ja: "沖縄 — 组踊と琉球芸能",
+                    zh: "沖繩——組踊與琉球藝能",
                   })}
                 </h3>
                 <p className="text-sm text-text/60 font-light mt-2">
                   {t({
-                    ko: "UNESCO 2010 등재. 류큐 왕국에서 일본 제국으로 강제 편입. 궁중/엘리트 전승 방식.",
-                    en: "UNESCO 2010. Forced incorporation from the Ryukyu Kingdom into Imperial Japan. Elite/royal court transmission method.",
-                    ja: "UNESCO2010年。琉球王国から大日本帝国への強制編入。宮廷/エリートの伝承方式。",
-                    zh: "UNESCO 2010年。從琉球王國強制併入日本帝國。宮廷/精英傳承方式。",
+                    ko: "UNESCO 2010 등재. 류큐 처분·왕국 해체(1879) 이후 재조직. 계보·사제 관계 중심의 전승 (현장 인터뷰 기반).",
+                    en: "UNESCO 2010. Reorganized after the abolition of the Ryukyu Kingdom (1879). Transmission through lineages and master–disciple ties (based on field interviews).",
+                    ja: "UNESCO2010年。琉球処分・王国解体（1879年）以後の再組織。系譜と師弟関係を中心とする伝承（現地インタビューに基づく）。",
+                    zh: "UNESCO 2010年。琉球處分・王國解體（1879）後的重組。以系譜與師徒關係為中心的傳承（基於田野訪談）。",
                   })}
                 </p>
               </Link>
@@ -350,7 +350,7 @@ export default function ResearchPage() {
                 </h3>
                 <p className="text-sm text-text/60 font-light mt-2">
                   {t({
-                    ko: "UNESCO 미가입. 식민화·강제이주 속에서 의례를 관광/공연으로 재구성하며 생존. 우리만의 기여.",
+                    ko: "UNESCO 미가입. 식민화·강제이주 속에서 등재 없이 살아남는 의례 — 이 비교의 고유한 축.",
                     en: "Not a UNESCO member. Reconstructing rituals as tourism and performance amid colonization and forced relocation. Our unique contribution.",
                     ja: "UNESCO未加盟。植民地化・強制移住の中で儀礼を観光/公演として再構成しながら生存。私たちだけの貢献。",
                     zh: "非UNESCO成員。在殖民化、強制遷移中將儀式重構為觀光/演出而生存。我們獨有的貢獻。",

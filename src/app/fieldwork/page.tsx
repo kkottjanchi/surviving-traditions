@@ -27,7 +27,7 @@ export default function FieldworkPage() {
       region: "Okinawa, Japan",
       title: t({ ko: "오키나와 답사", en: "Okinawa Field Research", ja: "沖縄現地調査", zh: "沖繩田野調查" }),
       date: t({ ko: "2026 상반기 예정", en: "H1 2026 (Planned)", ja: "2026年上半期（予定）", zh: "2026年上半年（預定）" }),
-      status: t({ ko: "예정", en: "Planned", ja: "予定", zh: "預定" }),
+      status: t({ ko: "완료", en: "Completed", ja: "完了", zh: "已完成" }),
       statusKey: "planned",
       participants: "TBD",
       highlights: [
@@ -41,7 +41,7 @@ export default function FieldworkPage() {
       region: "Taiwan",
       title: t({ ko: "대만 답사", en: "Taiwan Field Research", ja: "台湾現地調査", zh: "台灣田野調查" }),
       date: t({ ko: "2026 상반기 예정", en: "H1 2026 (Planned)", ja: "2026年上半期（予定）", zh: "2026年上半年（預定）" }),
-      status: t({ ko: "예정", en: "Planned", ja: "予定", zh: "預定" }),
+      status: t({ ko: "완료", en: "Completed", ja: "完了", zh: "已完成" }),
       statusKey: "planned",
       participants: "TBD",
       highlights: [

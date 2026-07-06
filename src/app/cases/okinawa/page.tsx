@@ -48,18 +48,18 @@ export default function OkinawaPage() {
                 </p>
                 <p>
                   {t({
-                    ko: "본토와의 관계 속에서 전통이 어떻게 정체성의 도구가 되었는가. 근대화의 압력 속에서 궁중 전승이라는 엘리트적 방식이 오히려 생존에 유리했는지, 불리했는지를 묻는다.",
-                    en: "How did tradition become a tool of identity within the relationship with the mainland? We ask whether the elite method of royal court transmission proved advantageous or disadvantageous for survival amid the pressures of modernization.",
-                    ja: "本土との関係の中で、伝統はいかにアイデンティティの道具となったのか。近代化の圧力の中で、宮廷伝承というエリート的な方法が、生存に有利だったのか、不利だったのかを問う。",
-                    zh: "在與本土的關係中，傳統如何成為身份認同的工具？在現代化壓力下，宮廷傳承這種精英方式究竟有利於還是不利於生存？",
+                    ko: "본토와의 관계 속에서 전통이 어떻게 정체성의 도구가 되었는가. 그리고 1972년 국가지정 이후 국가는 무엇을 했고, 민간은 무엇을 계속해 왔는가를 묻는다.",
+                    en: "How did tradition become a tool of identity within the relationship with the mainland? And after national designation in 1972 — what did the state do, and what did private citizens keep doing?",
+                    ja: "本土との関係の中で、伝統はいかにアイデンティティの道具となったのか。そして1972年の国指定以降、国家は何をし、民間は何を続けてきたのかを問う。",
+                    zh: "在與本土的關係中，傳統如何成為身份認同的工具？1972年國家指定之後——國家做了什麼，民間又持續做了什麼？",
                   })}
                 </p>
                 <p>
                   {t({
-                    ko: "제주와의 핵심 차이: 제주는 공동체 전체가 의례를 품었지만, 오키나와는 궁중이라는 특정 계층이 전승을 담당했다. 생존의 주체가 다르면 생존의 방식도 달라진다.",
-                    en: "The key difference from Jeju: Jeju's entire community embraced the ritual, but in Okinawa, a specific class — the royal court — bore responsibility for transmission. When the subject of survival differs, so does the way of surviving.",
-                    ja: "済州との核心的な違い：済州はコミュニティ全体が儀礼を担ったが、沖縄では宮廷という特定の階層が伝承を担当した。生存の主体が異なれば、生存の方式も異なる。",
-                    zh: "與濟州的核心差異：濟州是整個社群承載儀式，而沖繩是宮廷這一特定階層負責傳承。生存的主體不同，生存的方式也不同。",
+                    ko: "제주와의 비교점: 두 지역 모두 국가 지정을 받았지만, 지정 이후의 경로가 서로 달랐다. 그 차이가 전승과 감각에 어떻게 작동하는지가 이 비교의 질문이다.",
+                    en: "The point of comparison with Jeju: both regions received national designation, but their paths afterward diverged. How that difference acts on transmission and the senses is the question of this comparison.",
+                    ja: "済州との比較点：両地域とも国の指定を受けたが、指定以後の経路は異なった。その違いが伝承と感覚にどう作用するのかが、この比較の問いである。",
+                    zh: "與濟州的比較點：兩地都獲得國家指定，但指定之後的路徑各不相同。這種差異如何作用於傳承與感官，正是本比較的問題。",
                   })}
                 </p>
               </div>
@@ -320,10 +320,10 @@ export default function OkinawaPage() {
               <ul className="space-y-3 text-sm text-text/70 font-light">
                 <li className="border-l-2 border-accent/40 pl-4">
                   {t({
-                    ko: "궁중 전승이라는 엘리트적 방식이 근대화 속 생존에 유리했는가, 불리했는가?",
-                    en: "Did the elite method of royal court transmission prove advantageous or disadvantageous for survival amid modernization?",
-                    ja: "宮廷伝承というエリート的な方式は、近代化の中での生存に有利だったのか、不利だったのか？",
-                    zh: "宮廷傳承這種精英方式，在現代化過程中有利於還是不利於生存？",
+                    ko: "오키나와 전투(1945) 이후 전통 예술은 어떻게 재건되었는가?",
+                    en: "How were traditional arts rebuilt after the Battle of Okinawa (1945)?",
+                    ja: "沖縄戦（1945年）以後、伝統芸能はどのように再建されたのか？",
+                    zh: "沖繩戰役（1945）之後，傳統藝能如何重建？",
                   })}
                 </li>
                 <li className="border-l-2 border-accent/40 pl-4">
@@ -336,10 +336,10 @@ export default function OkinawaPage() {
                 </li>
                 <li className="border-l-2 border-accent/40 pl-4">
                   {t({
-                    ko: "미야코지마 판투(가면신 방문) 등 오키나와의 다른 전통과 쿠미오도리의 전승 방식 차이는?",
-                    en: "What are the differences in transmission between Kumiodori and other Okinawan traditions, such as the Pantu masked deity ritual of Miyakojima?",
-                    ja: "宮古島のパーントゥ（仮面神の訪問）など、沖縄の他の伝統とクミオドリの伝承方式の違いは？",
-                    zh: "宮古島的パントゥ（面具神拜訪）等沖繩其他傳統與組踊傳承方式的差異是什麼？",
+                    ko: "정부 지원 외에, 공동체가 스스로 전통을 유지해 온 방식은 무엇인가?",
+                    en: "Beyond government support, how has the community sustained its traditions on its own?",
+                    ja: "政府の支援以外に、共同体が自ら伝統を維持してきた方法は何か？",
+                    zh: "在政府支援之外，社群靠什麼方式自行維繫傳統？",
                   })}
                 </li>
               </ul>

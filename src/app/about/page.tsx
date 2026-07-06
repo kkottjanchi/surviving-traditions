@@ -61,10 +61,10 @@ export default function AboutPage() {
                   })}
                 </strong>{" "}
                 {t({
-                  ko: "(Archaeology of Senses: Surviving Traditions)은 전통 공연예술이 어떻게 살아남았는가를 묻는 비교 연구 프로젝트입니다. 2026년 한국문화예술위원회 국제협력네트워크 사업의 지원을 받아 제주, 오키나와(류큐), 대만 세 지역의 전통을 비교합니다.",
-                  en: "Archaeology of the Senses: Surviving Traditions is a comparative research project asking how traditional performing arts have survived. Supported by the 2026 Arts Council Korea International Cooperation Network, it compares traditions across three regions: Jeju, Okinawa (Ryukyu), and Taiwan.",
-                  ja: "「感覚の考古学：生存する伝統」は、伝統的な舞台芸術がいかに生き残ってきたかを問う比較研究プロジェクトです。2026年韓国文化芸術委員会国際協力ネットワーク事業の支援を受け、済州、沖縄（琉球）、台湾の3地域の伝統を比較します。",
-                  zh: "「感官考古學：生存傳統」是一個比較研究計畫，探問傳統表演藝術如何生存下來。獲得2026年韓國文化藝術委員會國際合作網絡事業支援，比較濟州、沖繩（琉球）、台灣三個地區的傳統。",
+                  ko: "(Archaeology of Senses: Surviving Traditions)은 전통 공연예술이 어떻게 살아남았고, 지금도 무엇을 바꾸고 무엇을 지키고 무엇을 잃으며 살아남는 중인가를 묻는 비교 연구 프로젝트입니다. 여기서 '전통'은 몸에서 몸으로 전승되는 전통 공연예술을 가리킵니다 — 문서에 남지 않는 전승이 격변의 영향을 가장 직접 받기 때문입니다. 2026년 한국문화예술위원회 국제협력네트워크 사업의 지원을 받아 제주, 오키나와(류큐), 대만 세 지역을 비교합니다. 연구책임(디렉터)은 최샘이 — 공연기획자이자 연구자입니다.",
+                  en: "Archaeology of the Senses: Surviving Traditions is a comparative research project asking how traditional performing arts have survived — and how they keep surviving now: what they change, keep, and lose. By 'tradition' we mean performing arts transmitted from body to body — transmission that leaves no documents is hit most directly by upheaval. Supported by the 2026 Arts Council Korea International Cooperation Network, it compares three regions: Jeju, Okinawa (Ryukyu), and Taiwan. Directed by SEMI CHOI — performing arts producer and researcher.",
+                  ja: "「感覚の考古学：生存する伝統」は、伝統芸能がいかに生き残り、今も何を変え、何を守り、何を失いながら生き延びているのかを問う比較研究プロジェクトです。ここでの「伝統」とは、体から体へ伝承される伝統芸能を指します。2026年韓国文化芸術委員会国際協力ネットワーク事業の支援を受け、済州・沖縄（琉球）・台湾の3地域を比較します。研究責任（ディレクター）はチェ・セミ — 公演企画者・研究者です。",
+                  zh: "「感官考古學：生存傳統」是一個比較研究計畫，探問傳統表演藝術如何存活至今——現在仍在改變什麼、守住什麼、失去什麼。這裡的「傳統」指身體傳承的傳統表演藝術。獲得2026年韓國文化藝術委員會國際合作網絡事業支援，比較濟州、沖繩（琉球）、台灣三地。研究負責人（總監）為崔賽米（SEMI CHOI）——表演藝術製作人暨研究者。",
                 })}
               </p>
               <p>
@@ -78,10 +78,10 @@ export default function AboutPage() {
               </p>
               <p>
                 {t({
-                  ko: "류큐는 450년 독립 왕국에서 일본 병합과 오키나와 전투를 거쳤고, 대만 원주민은 16개 부족이 평지에서 산으로 밀려났으며, 제주는 4·3 사건으로 육지로 흩어졌습니다. 이들의 전통예술은 쫓겨나면서도 살아남았습니다. 우리는 '감각의 고고학'이라는 질적 연구 방법으로 관광화와 보존 사이, 소멸과 변신 사이의 이중성을 발굴합니다.",
-                  en: "Ryukyu survived a 450-year independent kingdom before annexation by Japan and the Battle of Okinawa. Taiwan's sixteen indigenous tribes were pushed from the plains into the mountains. Jeju was scattered to the mainland by the April 3rd Incident. Their traditional arts survived even while being driven out. We excavate this duality — between touristification and preservation, between extinction and transformation — through the qualitative method we call 'Archaeology of the Senses.'",
-                  ja: "琉球は450年の独立王国の後、日本への併合と沖縄戦を経た。台湾の16の先住民族は平地から山へと追いやられた。済州は4・3事件によって本土へ散らばった。彼らの伝統芸術は、追われながらも生き残った。私たちは「感覚の考古学」という質的研究方法で、観光化と保存の間、消滅と変身の間の二重性を発掘します。",
-                  zh: "琉球在450年獨立王國後，經歷了被日本併吞與沖繩戰役。台灣的16個原住民族從平地被趕到山上。濟州因四三事件而流散至本土。他們的傳統藝術在被驅逐的過程中仍然存活下來。我們用「感官考古學」這種質性研究方法，發掘觀光化與保存之間、消滅與變身之間的雙重性。",
+                  ko: "류큐는 450년 독립 왕국에서 일본 병합과 오키나와 전투를 거쳤고, 대만 원주민은 16개 부족이 평지에서 산으로 밀려났으며, 제주는 4·3 사건으로 육지로 흩어졌습니다. 이들의 전통예술은 쫓겨나면서도 살아남았습니다. 우리는 '감각의 고고학'이라는 렌즈로 — 연구 방법은 감각 민족지학(Sarah Pink)입니다 — 관광화와 보존 사이, 소멸과 변신 사이의 이중성을 발굴합니다.",
+                  en: "Ryukyu survived a 450-year independent kingdom before annexation by Japan and the Battle of Okinawa. Taiwan's sixteen indigenous tribes were pushed from the plains into the mountains. Jeju was scattered to the mainland by the April 3rd Incident. Their traditional arts survived even while being driven out. We excavate this duality — between touristification and preservation, between extinction and transformation — through the lens we call 'Archaeology of the Senses' — our research method is sensory ethnography (Sarah Pink).",
+                  ja: "琉球は450年の独立王国の後、日本への併合と沖縄戦を経た。台湾の16の先住民族は平地から山へと追いやられた。済州は4・3事件によって本土へ散らばった。彼らの伝統芸術は、追われながらも生き残った。私たちは「感覚の考古学」というレンズで——研究方法は感覚民族誌（Sarah Pink）——観光化と保存の間、消滅と変身の間の二重性を発掘します。",
+                  zh: "琉球在450年獨立王國後，經歷了被日本併吞與沖繩戰役。台灣的16個原住民族從平地被趕到山上。濟州因四三事件而流散至本土。他們的傳統藝術在被驅逐的過程中仍然存活下來。我們用「感官考古學」這一視角——研究方法為感官民族誌（Sarah Pink）——發掘觀光化與保存之間、消滅與變身之間的雙重性。",
                 })}
               </p>
               <p>
