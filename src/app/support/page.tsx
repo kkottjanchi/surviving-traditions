@@ -58,6 +58,7 @@ const ways = [
 const BANK_NAME = "카카오뱅크";
 const ACCOUNT_DISPLAY = "3333-16-6488983";
 const ACCOUNT_RAW = "3333166488983";
+const PAYPAL_ME = "https://www.paypal.me/ssohap";
 
 function DonateBlock() {
   const t = useT();
@@ -144,25 +145,48 @@ function DonateBlock() {
         </p>
       </div>
 
-      {/* 해외 후원 */}
+      {/* 해외 후원 — PayPal */}
       <div className="bg-white/8 rounded-xl p-5">
         <p className="text-xs text-white/50 mb-1">
-          {t({ ko: "해외에서 후원하기", en: "Support from abroad", ja: "海外からの支援", zh: "海外支持" })}
+          {t({ ko: "해외에서 후원하기 (PayPal · 카드)", en: "Support from abroad (PayPal · Card)", ja: "海外からの支援（PayPal・カード）", zh: "海外支持（PayPal・信用卡）" })}
         </p>
         <p className="text-sm font-light text-white/75 leading-relaxed mb-4">
           {t({
-            ko: "해외 카드·PayPal 후원 페이지를 준비하고 있습니다. 지금 바로 후원하고 싶으시면 이메일을 주세요 — 국제 송금(Wise/SWIFT) 정보를 바로 보내드립니다.",
-            en: "A card/PayPal donation page is on its way. To support right now, email us — we will send international transfer details (Wise/SWIFT) right away.",
-            ja: "海外カード・PayPal支援ページを準備中です。今すぐ支援をご希望の方はメールをください — 国際送金（Wise/SWIFT）の情報をすぐお送りします。",
-            zh: "海外信用卡／PayPal支持頁面正在準備中。若想立即支持，請發送電子郵件——我們將立即提供國際匯款（Wise/SWIFT）資訊。",
+            ko: "PayPal 계정이 없어도 카드로 바로 후원할 수 있습니다.",
+            en: "You can donate instantly by card — no PayPal account needed.",
+            ja: "PayPalアカウントがなくても、カードですぐに支援できます。",
+            zh: "即使沒有PayPal帳戶，也可以直接用信用卡支持。",
           })}
         </p>
-        <a
-          href="mailto:kccf.rpt@gmail.com?subject=[Surviving%20Traditions]%20International%20Support"
-          className="inline-block border border-white/30 text-white/90 text-sm px-5 py-2.5 rounded-full hover:bg-white/10 transition-colors"
-        >
-          kccf.rpt@gmail.com
-        </a>
+        <div className="flex flex-wrap gap-2 mb-3">
+          <a
+            href={PAYPAL_ME}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bg-white text-deep text-sm font-medium px-5 py-2.5 rounded-full hover:bg-warm transition-colors"
+          >
+            {t({ ko: "PayPal로 후원하기", en: "Donate via PayPal", ja: "PayPalで支援する", zh: "透過PayPal支持" })}
+          </a>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          {[5, 10, 20].map((eur) => (
+            <a
+              key={eur}
+              href={`${PAYPAL_ME}/${eur}EUR`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="border border-white/25 text-white/80 text-xs px-3.5 py-2 rounded-full hover:bg-white/10 transition-colors"
+            >
+              €{eur}
+            </a>
+          ))}
+          <a
+            href="mailto:kccf.rpt@gmail.com?subject=[Surviving%20Traditions]%20International%20Support"
+            className="border border-white/25 text-white/60 text-xs px-3.5 py-2 rounded-full hover:bg-white/10 transition-colors"
+          >
+            {t({ ko: "은행송금(Wise/SWIFT)은 이메일로", en: "Bank transfer (Wise/SWIFT) — email us", ja: "銀行送金（Wise/SWIFT）はメールで", zh: "銀行匯款（Wise/SWIFT）請來信" })}
+          </a>
+        </div>
       </div>
 
       <p className="text-xs text-white/40 mt-5 leading-relaxed">
