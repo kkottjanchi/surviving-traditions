@@ -18,7 +18,7 @@ export default function FieldworkPage() {
       participants: "최샘이, 박용화, 조계영",
       highlights: [
         t({ ko: "4/1 오전 9시 — 영등송별제 참관 (칠머리당 사라봉)", en: "4/1 9AM — Yeongdeunggut farewell rite (Chilmeridang Sarabong)", ja: "4/1 午前9時 — ヨンドゥングッ送別祭参観（チルモリダン サラボン）", zh: "4/1 上午9時 — 靈登送別祭參觀（七頭堂沙羅峰）" }),
-        t({ ko: "해녀박물관 방문 (공항에서 30분)", en: "Haenyeo Museum visit (30 min from airport)", ja: "海女博物館訪問（空港から30分）", zh: "海女博物館參觀（距機場30分鐘）" }),
+        t({ ko: "제주박물관 방문", en: "Jeju Museum visit", ja: "済州博物館訪問", zh: "濟州博物館參觀" }),
         t({ ko: "현장 기록: 영상 14건, 사진 20장", en: "Field records: 14 videos, 20 photos", ja: "現地記録：映像14件、写真20枚", zh: "現場記錄：影片14件、照片20張" }),
       ],
       notes: t({ ko: "상세 기록 및 미디어 자료는 멤버 로그인 후 열람 가능 (Supabase 연동 후 활성화 예정)", en: "Detailed records and media available after member login (to be activated after Supabase integration)", ja: "詳細記録・メディア資料はメンバーログイン後に閲覧可能（Supabase連携後に有効化予定）", zh: "詳細記錄與媒體資料需會員登入後查看（Supabase整合後啟用）" }),

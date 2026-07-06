@@ -178,10 +178,10 @@ export default function JejuPage() {
                 </p>
                 <p>
                   {t({
-                    ko: "해녀박물관 방문",
-                    en: "Visited Haenyeo Museum",
-                    ja: "海女博物館訪問",
-                    zh: "參觀海女博物館",
+                    ko: "제주박물관 방문",
+                    en: "Visited the Jeju Museum",
+                    ja: "済州博物館訪問",
+                    zh: "參觀濟州博物館",
                   })}
                 </p>
                 <p>
