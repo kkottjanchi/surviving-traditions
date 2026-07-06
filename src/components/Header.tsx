@@ -43,15 +43,25 @@ export default function Header() {
 
         {/* 데스크톱 내비게이션 */}
         <nav className="hidden md:flex items-center gap-5">
-          {navItems.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="text-sm text-text/70 hover:text-earth transition-colors"
-            >
-              {item.label}
-            </Link>
-          ))}
+          {navItems.map((item) =>
+            item.href === "/support" ? (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="text-sm bg-accent text-white px-3.5 py-1.5 rounded-full hover:bg-earth transition-colors"
+              >
+                &hearts; {item.label}
+              </Link>
+            ) : (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="text-sm text-text/70 hover:text-earth transition-colors"
+              >
+                {item.label}
+              </Link>
+            )
+          )}
         </nav>
 
         {/* 글씨 크기 + 모바일 메뉴 */}
@@ -88,9 +98,13 @@ export default function Header() {
               key={item.href}
               href={item.href}
               onClick={() => setMenuOpen(false)}
-              className="block py-2 text-sm text-text/70 hover:text-earth"
+              className={
+                item.href === "/support"
+                  ? "block py-2 text-sm text-accent font-medium"
+                  : "block py-2 text-sm text-text/70 hover:text-earth"
+              }
             >
-              {item.label}
+              {item.href === "/support" ? <>&hearts; {item.label}</> : item.label}
             </Link>
           ))}
         </nav>

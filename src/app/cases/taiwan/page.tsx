@@ -2,6 +2,7 @@
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SupportCTA from "@/components/SupportCTA";
 import FadeIn from "@/components/FadeIn";
 import Link from "next/link";
 import { useT } from "@/lib/i18n";
@@ -271,6 +272,7 @@ export default function TaiwanPage() {
             </Link>
           </FadeIn>
         </section>
+              <SupportCTA />
       </main>
       <Footer />
     </>

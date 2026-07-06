@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
 import { LangProvider } from "@/lib/i18n";
+import SupportFloat from "@/components/SupportFloat";
 
 const GA_ID = "G-Z3ZGMM7S4H";
 
@@ -38,7 +39,10 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col">
-        <LangProvider>{children}</LangProvider>
+        <LangProvider>
+          {children}
+          <SupportFloat />
+        </LangProvider>
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
           strategy="afterInteractive"

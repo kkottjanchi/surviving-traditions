@@ -30,7 +30,16 @@ export default function Footer() {
         <Link href="/team" className="hover:text-white/60 transition-colors">Team</Link>
         <Link href="/publications" className="hover:text-white/60 transition-colors">Publications</Link>
         <Link href="/join" className="hover:text-white/60 transition-colors">Join</Link>
+        <Link href="/support" className="text-accent hover:text-white/80 transition-colors">&hearts; Support</Link>
       </nav>
+      <p className="text-xs text-white/40 mb-8">
+        {t({
+          ko: "이 연구는 개인 후원으로 이어집니다 — 카카오뱅크 3333-16-6488983",
+          en: "This research continues through individual support — see the Support page",
+          ja: "この研究は個人の支援によって続いています — 支援ページへ",
+          zh: "這項研究因個人支持而延續——請見支持頁面",
+        })}
+      </p>
       <div className="text-xs text-white/25 space-y-1">
         <p>
           {t({

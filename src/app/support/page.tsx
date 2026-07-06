@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FadeIn from "@/components/FadeIn";
 import Link from "next/link";
+import { useState } from "react";
 import { useT } from "@/lib/i18n";
 
 const ways = [
@@ -54,6 +55,128 @@ const ways = [
   },
 ];
 
+const BANK_NAME = "카카오뱅크";
+const ACCOUNT_DISPLAY = "3333-16-6488983";
+const ACCOUNT_RAW = "3333166488983";
+
+function DonateBlock() {
+  const t = useT();
+  const [copied, setCopied] = useState(false);
+
+  async function copyAccount() {
+    try {
+      await navigator.clipboard.writeText(`${BANK_NAME} ${ACCOUNT_DISPLAY}`);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2500);
+    } catch {
+      /* clipboard 미지원 브라우저: 텍스트가 화면에 이미 노출되어 있음 */
+    }
+  }
+
+  function tossSend(amount?: number) {
+    const amt = amount ? `amount=${amount}&` : "";
+    window.location.href = `supertoss://send?${amt}bank=${encodeURIComponent(BANK_NAME)}&accountNo=${ACCOUNT_RAW}`;
+  }
+
+  const presets = [
+    { amount: 5000, label: { ko: "커피 한 잔 5,000", en: "A coffee 5,000", ja: "コーヒー一杯 5,000", zh: "一杯咖啡 5,000" } },
+    { amount: 10000, label: { ko: "전사 한 페이지 10,000", en: "A page 10,000", ja: "一ページ 10,000", zh: "一頁 10,000" } },
+    { amount: 30000, label: { ko: "통역 한 시간 30,000", en: "An hour 30,000", ja: "一時間 30,000", zh: "一小時 30,000" } },
+  ];
+
+  return (
+    <div className="bg-deep text-white rounded-2xl p-8 mb-8">
+      <p className="text-xs text-accent uppercase tracking-widest mb-2">
+        {t({ ko: "지금 바로 후원하기", en: "Support Right Now", ja: "今すぐ支援する", zh: "立即支持" })}
+      </p>
+      <p className="font-serif text-xl text-white/90 mb-6">
+        {t({
+          ko: "커피 한 잔이 다음 현장의 통역 한 시간이 됩니다.",
+          en: "A cup of coffee becomes an hour of fieldwork interpretation.",
+          ja: "コーヒー一杯が、次の現地調査の通訳一時間になります。",
+          zh: "一杯咖啡，就是下一次田野的一小時口譯。",
+        })}
+      </p>
+
+      {/* 국내 계좌 */}
+      <div className="bg-white/8 rounded-xl p-5 mb-4">
+        <p className="text-xs text-white/50 mb-1">
+          {t({ ko: "국내 후원 계좌", en: "Korean bank account (KRW)", ja: "韓国国内の支援口座", zh: "韓國國內支持帳戶" })}
+        </p>
+        <p className="text-lg font-medium tracking-wide mb-4">
+          {BANK_NAME} {ACCOUNT_DISPLAY}
+          <span className="text-sm text-white/50 font-light"> · 최샘이</span>
+        </p>
+        <div className="flex flex-wrap gap-2 mb-3">
+          <button
+            onClick={copyAccount}
+            className="bg-white text-deep text-sm font-medium px-5 py-2.5 rounded-full hover:bg-warm transition-colors"
+          >
+            {copied
+              ? t({ ko: "복사됐어요", en: "Copied!", ja: "コピーしました", zh: "已複製" })
+              : t({ ko: "계좌번호 복사", en: "Copy account number", ja: "口座番号をコピー", zh: "複製帳號" })}
+          </button>
+          <button
+            onClick={() => tossSend()}
+            className="bg-accent text-white text-sm font-medium px-5 py-2.5 rounded-full hover:bg-earth transition-colors"
+          >
+            {t({ ko: "토스로 바로 보내기", en: "Send via Toss", ja: "Tossですぐ送る", zh: "用Toss立即匯款" })}
+          </button>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          {presets.map((p) => (
+            <button
+              key={p.amount}
+              onClick={() => tossSend(p.amount)}
+              className="border border-white/25 text-white/80 text-xs px-3.5 py-2 rounded-full hover:bg-white/10 transition-colors"
+            >
+              {t(p.label)}
+            </button>
+          ))}
+        </div>
+        <p className="text-[0.7rem] text-white/35 mt-3">
+          {t({
+            ko: "토스 버튼은 토스 앱이 설치된 휴대폰에서 열립니다. 다른 은행 앱에서는 계좌번호를 복사해 보내 주세요.",
+            en: "The Toss button opens on phones with the Toss app installed. From other banking apps, copy the account number.",
+            ja: "TossボタンはTossアプリがインストールされたスマートフォンで開きます。他の銀行アプリでは口座番号をコピーしてください。",
+            zh: "Toss按鈕在安裝了Toss應用的手機上開啟。其他銀行應用請複製帳號匯款。",
+          })}
+        </p>
+      </div>
+
+      {/* 해외 후원 */}
+      <div className="bg-white/8 rounded-xl p-5">
+        <p className="text-xs text-white/50 mb-1">
+          {t({ ko: "해외에서 후원하기", en: "Support from abroad", ja: "海外からの支援", zh: "海外支持" })}
+        </p>
+        <p className="text-sm font-light text-white/75 leading-relaxed mb-4">
+          {t({
+            ko: "해외 카드·PayPal 후원 페이지를 준비하고 있습니다. 지금 바로 후원하고 싶으시면 이메일을 주세요 — 국제 송금(Wise/SWIFT) 정보를 바로 보내드립니다.",
+            en: "A card/PayPal donation page is on its way. To support right now, email us — we will send international transfer details (Wise/SWIFT) right away.",
+            ja: "海外カード・PayPal支援ページを準備中です。今すぐ支援をご希望の方はメールをください — 国際送金（Wise/SWIFT）の情報をすぐお送りします。",
+            zh: "海外信用卡／PayPal支持頁面正在準備中。若想立即支持，請發送電子郵件——我們將立即提供國際匯款（Wise/SWIFT）資訊。",
+          })}
+        </p>
+        <a
+          href="mailto:kccf.rpt@gmail.com?subject=[Surviving%20Traditions]%20International%20Support"
+          className="inline-block border border-white/30 text-white/90 text-sm px-5 py-2.5 rounded-full hover:bg-white/10 transition-colors"
+        >
+          kccf.rpt@gmail.com
+        </a>
+      </div>
+
+      <p className="text-xs text-white/40 mt-5 leading-relaxed">
+        {t({
+          ko: "후원금은 다음 답사·통역·전사·번역·아카이브 공개 제작에 쓰이며, 사용처는 이 사이트에 구체적으로 공개합니다.",
+          en: "Donations fund the next fieldwork, interpretation, transcription, translation, and open-access archives. All uses are disclosed concretely on this site.",
+          ja: "支援金は次の現地調査・通訳・書き起こし・翻訳・アーカイブ公開の制作に使われ、使途はこのサイトで具体的に公開します。",
+          zh: "捐款用於下一次田野、口譯、逐字稿、翻譯與公開檔案的製作，用途將在本網站具體公開。",
+        })}
+      </p>
+    </div>
+  );
+}
+
 export default function SupportPage() {
   const t = useT();
 
@@ -74,6 +197,10 @@ export default function SupportPage() {
                 zh: "延續研究的方式",
               })}
             </h1>
+          </FadeIn>
+
+          <FadeIn delay={0.05}>
+            <DonateBlock />
           </FadeIn>
 
           <FadeIn delay={0.1}>

@@ -2,6 +2,7 @@
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SupportCTA from "@/components/SupportCTA";
 import FadeIn from "@/components/FadeIn";
 import UnescoDive from "@/components/UnescoDive";
 import Link from "next/link";
@@ -269,6 +270,7 @@ export default function JejuPage() {
             </Link>
           </FadeIn>
         </section>
+              <SupportCTA />
       </main>
       <Footer />
     </>

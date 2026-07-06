@@ -52,10 +52,10 @@ export default function TeamPage() {
         zh: "成均館大學 未來人文學社會創業融合專攻",
       }),
       description: t({
-        ko: "프로젝트 총괄 기획. 남사당놀이 원로 예술인 연구(졸업논문)에서 출발, 전통예술 공동체의 자생 메커니즘을 이론화. ISTR 리스본 발표자.",
-        en: "Project director. Starting from research on elderly Namsadang Nori artists (doctoral thesis), theorizing the self-sustaining mechanisms of traditional art communities. ISTR Lisbon presenter.",
-        ja: "プロジェクト総括企画。男寺堂遊び原老芸術人研究（卒業論文）から出発し、伝統芸術コミュニティの自生メカニズムを理論化。ISTRリスボン発表者。",
-        zh: "專案總籌。從男寺黨遊戲原老藝術人研究（畢業論文）出發，理論化傳統藝術社群的自生機制。ISTR里斯本發表者。",
+        ko: "프로젝트 총괄 기획. 전통예술 원로 예술인의 삶과 문화정책 연구(박사논문)에서 출발, 전통예술 공동체의 자생 메커니즘을 이론화. ISTR 리스본 발표자.",
+        en: "Project director. Starting from doctoral research on the lives of elder traditional artists and cultural policy, theorizing the self-sustaining mechanisms of traditional art communities. ISTR Lisbon presenter.",
+        ja: "プロジェクト総括企画。伝統芸術の原老芸術家の人生と文化政策の研究（博士論文）から出発し、伝統芸術コミュニティの自生メカニズムを理論化。ISTRリスボン発表者。",
+        zh: "專案總籌。從傳統藝術原老藝術家的人生與文化政策研究（博士論文）出發，理論化傳統藝術社群的自生機制。ISTR里斯本發表者。",
       }),
     },
     {
@@ -64,10 +64,10 @@ export default function TeamPage() {
       role: t({ ko: "전통예술 / 풍물", en: "Traditional Arts / Pungmul", ja: "伝統芸術・プンムル", zh: "傳統藝術 / 農樂" }),
       affiliation: t({ ko: "풍물 교육 15년", en: "15 years of Pungmul education", ja: "プンムル教育15年", zh: "農樂教育15年" }),
       description: t({
-        ko: "국가무형유산 남사당놀이 이수자. 꼭두각시놀음 인형극을 중심으로 활동하며, 풍물 교육 15년 — 현장에서 전통예술 저변의 변화를 지켜봐 온 교육자의 눈으로 전승을 본다.",
-        en: "Certified transmitter of Namsadang Nori (National Intangible Cultural Heritage), focusing on Kkokdugaksi Noreum puppet theatre. Fifteen years of Pungmul education — sees transmission through the eyes of an educator who has watched the field change.",
-        ja: "国家無形遺産ナムサダンノリ履修者。コクドゥガクシノルム（人形劇）を中心に活動し、プンムル教育15年 — 現場の変化を見つめてきた教育者の目で伝承を見る。",
-        zh: "國家無形遺產男寺黨遊戲履修者，以木偶戲（Kkokdugaksi Noreum）為中心活動。農樂教育15年——以長期觀察現場變化的教育者之眼看待傳承。",
+        ko: "전통연희 이수자(국가무형유산). 꼭두각시놀음 인형극을 중심으로 활동하며, 풍물 교육 15년 — 현장에서 전통예술 저변의 변화를 지켜봐 온 교육자의 눈으로 전승을 본다.",
+        en: "Certified transmitter of Korean traditional performance (National Intangible Cultural Heritage), focusing on Kkokdugaksi Noreum puppet theatre. Fifteen years of Pungmul education — sees transmission through the eyes of an educator who has watched the field change.",
+        ja: "伝統演戯履修者（国家無形遺産）。コクドゥガクシノルム（人形劇）を中心に活動し、プンムル教育15年 — 現場の変化を見つめてきた教育者の目で伝承を見る。",
+        zh: "傳統演戲履修者（國家無形遺產），以木偶戲（Kkokdugaksi Noreum）為中心活動。農樂教育15年——以長期觀察現場變化的教育者之眼看待傳承。",
       }),
     },
     {

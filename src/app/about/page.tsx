@@ -70,10 +70,10 @@ export default function AboutPage() {
               <p>
                 <strong className="font-medium text-deep">4COP</strong>
                 {t({
-                  ko: "는 유랑의 감각을 연구하는 프로젝트 그룹입니다. 남사당놀이라는 유랑 예술을 출발점으로, 떠도는 것들의 생존 전략, 이동 속의 정체성, 정주하지 않는 예술의 미래를 탐구합니다.",
-                  en: " is a project group that researches the senses of wandering. Starting from namsadang nori — a nomadic art form — we explore the survival strategies of wandering things, identity in motion, and the future of art that does not settle.",
-                  ja: "は、流浪の感覚を研究するプロジェクトグループです。南寺堂遊び（ナムサダンノリ）という流浪芸術を出発点に、さまようものの生存戦略、移動の中のアイデンティティ、定住しない芸術の未来を探求します。",
-                  zh: "是研究流浪感覺的計畫團體。以男寺黨遊戲這種流浪藝術為出發點，探索流浪事物的生存策略、移動中的認同，以及不定居藝術的未來。",
+                  ko: "는 유랑의 감각을 연구하는 프로젝트 그룹입니다. 떠돌며 공연해 온 한국 유랑 예술의 감각을 출발점으로, 떠도는 것들의 생존 전략, 이동 속의 정체성, 정주하지 않는 예술의 미래를 탐구합니다.",
+                  en: " is a project group that researches the senses of wandering. Starting from the sensibility of Korea's itinerant performing arts, we explore the survival strategies of wandering things, identity in motion, and the future of art that does not settle.",
+                  ja: "は、流浪の感覚を研究するプロジェクトグループです。旅しながら演じてきた韓国の流浪芸術の感覚を出発点に、さまようものの生存戦略、移動の中のアイデンティティ、定住しない芸術の未来を探求します。",
+                  zh: "是研究流浪感覺的計畫團體。以韓國流浪表演藝術的感覺為出發點，探索流浪事物的生存策略、移動中的認同，以及不定居藝術的未來。",
                 })}
               </p>
               <p>
