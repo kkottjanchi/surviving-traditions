@@ -67,10 +67,10 @@ export default function JejuPage() {
                 </p>
                 <p>
                   {t({
-                    ko: "칠머리당 영등굿은 1986년 국가 지정을, 2009년 유네스코 인류무형문화유산 등재를 거쳤다. 지정과 등재 전후로 공동체의 전승 방식은 어떻게 달라졌는가 — 이것이 이 연구의 1차 질문이다.",
-                    en: "Chilmeori-dang Yeongdeunggut received national designation in 1986 and UNESCO inscription in 2009. How did the community's modes of transmission change before and after — this is the primary question of this research.",
-                    ja: "チルメオリダン・ヨンドゥングッは1986年に国指定を、2009年にユネスコ無形文化遺産登録を経た。指定と登録の前後で共同体の伝承方式はどう変わったのか — これが本研究の第一の問いである。",
-                    zh: "七梅里堂靈登祭於1986年獲國家指定，2009年列入UNESCO人類非物質文化遺產名錄。指定與列名前後，社群的傳承方式如何改變——這是本研究的首要問題。",
+                    ko: "칠머리당 영등굿은 1980년 국가 지정을, 2009년 유네스코 인류무형문화유산 등재를 거쳤다. 지정과 등재 전후로 공동체의 전승 방식은 어떻게 달라졌는가 — 이것이 이 연구의 1차 질문이다.",
+                    en: "Chilmeori-dang Yeongdeunggut received national designation in 1980 and UNESCO inscription in 2009. How did the community's modes of transmission change before and after — this is the primary question of this research.",
+                    ja: "チルメオリダン・ヨンドゥングッは1980年に国指定を、2009年にユネスコ無形文化遺産登録を経た。指定と登録の前後で共同体の伝承方式はどう変わったのか — これが本研究の第一の問いである。",
+                    zh: "七梅里堂靈登祭於1980年獲國家指定，2009年列入UNESCO人類非物質文化遺產名錄。指定與列名前後，社群的傳承方式如何改變——這是本研究的首要問題。",
                   })}
                 </p>
               </div>

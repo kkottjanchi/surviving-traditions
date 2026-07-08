@@ -119,10 +119,10 @@ export default function TeamPage() {
       name: "오민정 Minjung Oh",
       role: t({ ko: "공동 연구자", en: "Co-Researcher", ja: "共同研究者", zh: "共同研究者" }),
       affiliation: t({
-        ko: "한국교원대학교 독일교육학과 교수",
-        en: "Professor, Department of German Education, Korea National University of Education",
-        ja: "韓国教員大学校ドイツ教育学科教授",
-        zh: "韓國教員大學德國教育學系教授",
+        ko: "한국교원대학교 독어교육과 교수",
+        en: "Professor, Department of German Language Education, Korea National University of Education",
+        ja: "韓国教員大学校独語教育科教授",
+        zh: "韓國教員大學德語教育系教授",
       }),
       description: t({
         ko: "ISTR 2026 공동 저자. 비교교육학 관점에서 전통 전승 메커니즘을 분석.",
