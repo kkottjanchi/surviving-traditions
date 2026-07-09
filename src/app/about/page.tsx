@@ -61,19 +61,19 @@ export default function AboutPage() {
                   })}
                 </strong>{" "}
                 {t({
-                  ko: "(Archaeology of Senses: Surviving Traditions)은 전통 공연예술이 어떻게 살아남았고, 지금도 무엇을 바꾸고 무엇을 지키고 무엇을 잃으며 살아남는 중인가를 묻는 비교 연구 프로젝트입니다. 여기서 '전통'은 몸에서 몸으로 전승되는 전통 공연예술을 가리킵니다 — 문서에 남지 않는 전승이 격변의 영향을 가장 직접 받기 때문입니다. 2026년 한국문화예술위원회 국제협력네트워크 사업의 지원을 받아 제주, 오키나와(류큐), 대만 세 지역을 비교합니다. 연구책임(디렉터)은 최샘이 — 공연기획자이자 연구자입니다.",
-                  en: "Archaeology of the Senses: Surviving Traditions is a comparative research project asking how traditional performing arts have survived — and how they keep surviving now: what they change, keep, and lose. By 'tradition' we mean performing arts transmitted from body to body — transmission that leaves no documents is hit most directly by upheaval. Supported by the 2026 Arts Council Korea International Cooperation Network, it compares three regions: Jeju, Okinawa (Ryukyu), and Taiwan. Directed by SEMI CHOI — performing arts producer and researcher.",
-                  ja: "「感覚の考古学：生存する伝統」は、伝統芸能がいかに生き残り、今も何を変え、何を守り、何を失いながら生き延びているのかを問う比較研究プロジェクトです。ここでの「伝統」とは、体から体へ伝承される伝統芸能を指します。2026年韓国文化芸術委員会国際協力ネットワーク事業の支援を受け、済州・沖縄（琉球）・台湾の3地域を比較します。研究責任（ディレクター）はチェ・セミ — 公演企画者・研究者です。",
-                  zh: "「感官考古學：生存傳統」是一個比較研究計畫，探問傳統表演藝術如何存活至今——現在仍在改變什麼、守住什麼、失去什麼。這裡的「傳統」指身體傳承的傳統表演藝術。獲得2026年韓國文化藝術委員會國際合作網絡事業支援，比較濟州、沖繩（琉球）、台灣三地。研究負責人（總監）為崔賽米（SEMI CHOI）——表演藝術製作人暨研究者。",
+                  ko: "(Archaeology of Senses: Surviving Traditions)은 전통 공연예술이 어떻게 살아남았고, 지금도 무엇을 바꾸고 무엇을 지키고 무엇을 잃으며 살아남는 중인가를 묻는 비교 연구 프로젝트입니다. 이 연구는 몸에서 몸으로 전승되는 전통 공연예술 공동체에서 출발했지만, 국제적으로 소통 가능한 공통 언어로 유네스코의 '무형유산(intangible cultural heritage)' 개념을 채택해 이들을 '무형유산 공동체'라고 부릅니다 — 문서에 남지 않는 전승이 격변의 영향을 가장 직접 받기 때문입니다. 2026년 한국문화예술위원회 국제협력네트워크 사업의 지원을 받아 제주, 오키나와(류큐), 대만 세 지역을 비교합니다. 연구책임(디렉터)은 최샘이 — 공연기획자이자 연구자입니다.",
+                  en: "Archaeology of the Senses: Surviving Traditions is a comparative research project asking how traditional performing arts have survived — and how they keep surviving now: what they change, keep, and lose. This research began with traditional performing arts communities transmitted from body to body, but adopts UNESCO's concept of 'intangible cultural heritage' as an internationally shared language, calling them intangible cultural heritage communities — because transmission that leaves no documents is hit most directly by upheaval. Supported by the 2026 Arts Council Korea International Cooperation Network, it compares three regions: Jeju, Okinawa (Ryukyu), and Taiwan. Directed by SEMI CHOI — performing arts producer and researcher.",
+                  ja: "「感覚の考古学：生存する伝統」は、伝統芸能がいかに生き残り、今も何を変え、何を守り、何を失いながら生き延びているのかを問う比較研究プロジェクトです。本研究は体から体へ伝承される伝統芸能の共同体から出発しましたが、国際的な共通言語としてユネスコの「無形遺産（intangible cultural heritage）」概念を採用し、これらを「無形遺産共同体」と呼びます。2026年韓国文化芸術委員会国際協力ネットワーク事業の支援を受け、済州・沖縄（琉球）・台湾の3地域を比較します。研究責任（ディレクター）はチェ・セミ — 公演企画者・研究者です。",
+                  zh: "「感官考古學：生存傳統」是一個比較研究計畫，探問傳統表演藝術如何存活至今——現在仍在改變什麼、守住什麼、失去什麼。本研究從身體傳承的傳統表演藝術社群出發，但採用聯合國教科文組織的「無形文化遺產」概念作為國際共通語言，稱之為「無形遺產社群」。獲得2026年韓國文化藝術委員會國際合作網絡事業支援，比較濟州、沖繩（琉球）、台灣三地。研究負責人（總監）為崔賽米（SEMI CHOI）——表演藝術製作人暨研究者。",
                 })}
               </p>
               <p>
                 <strong className="font-medium text-deep">4COP</strong>
                 {t({
-                  ko: "는 유랑의 감각을 연구하는 프로젝트 그룹입니다. 떠돌며 공연해 온 한국 유랑 예술의 감각을 출발점으로, 떠도는 것들의 생존 전략, 이동 속의 정체성, 정주하지 않는 예술의 미래를 탐구합니다.",
-                  en: " is a project group that researches the senses of wandering. Starting from the sensibility of Korea's itinerant performing arts, we explore the survival strategies of wandering things, identity in motion, and the future of art that does not settle.",
-                  ja: "は、流浪の感覚を研究するプロジェクトグループです。旅しながら演じてきた韓国の流浪芸術の感覚を出発点に、さまようものの生存戦略、移動の中のアイデンティティ、定住しない芸術の未来を探求します。",
-                  zh: "是研究流浪感覺的計畫團體。以韓國流浪表演藝術的感覺為出發點，探索流浪事物的生存策略、移動中的認同，以及不定居藝術的未來。",
+                  ko: "는 떠도는 것들의 감각을 연구하는 프로젝트 그룹입니다. 이동하며 공연해 온 한국 예술의 감각을 출발점으로, 떠도는 것들의 생존 전략, 이동 속의 정체성, 정주하지 않는 예술의 미래를 탐구합니다.",
+                  en: " is a project group that researches the senses of things that move. Starting from the sensibility of Korea's travelling performing arts, we explore the survival strategies of wandering things, identity in motion, and the future of art that does not settle.",
+                  ja: "は、さまようものの感覚を研究するプロジェクトグループです。移動しながら演じてきた韓国の芸術の感覚を出発点に、さまようものの生存戦略、移動の中のアイデンティティ、定住しない芸術の未来を探求します。",
+                  zh: "是研究移動事物感覺的計畫團體。以韓國移動表演藝術的感覺為出發點，探索流浪事物的生存策略、移動中的認同，以及不定居藝術的未來。",
                 })}
               </p>
               <p>

@@ -203,10 +203,10 @@ export default function ResearchPage() {
               </p>
               <p className="text-[0.95rem] leading-relaxed font-light text-text/85">
                 {t({
-                  ko: "'경험의 멸종(extinction of experience)'은 나비학자 로버트 마이클 파일(Pyle, 1993)이 제안한 개념입니다. 자연을 직접 경험할 기회가 사라지면 애정과 관심이 함께 사라지고, 관심을 잃은 것은 보호에서 밀려나 다시 경험의 가능성이 줄어든다 — 파일은 이 악순환을 '경험의 멸종 순환'이라 불렀습니다. 소가·개스턴(Soga & Gaston, 2016)은 이를 기회의 상실과 지향성의 상실이라는 두 원인과 피드백 루프 구조로 정식화했고, 크리스틴 로즌(Rosen, 2024)은 몸의 직접 경험이 '사용자 경험'으로 대체되는 기술사회의 문제로 확장했습니다. 이 연구는 이 계보를 이어받아 무형문화유산과 문화정책의 영역으로 가져옵니다. 전통 공연예술에서의 '경험의 멸종'이란 — 체화된 기예의 전승이 이루어지던 관계적·환경적·제도적 조건이 해체됨으로써, 특정한 방식으로 세계를 감각하고 체현하며 전달하는 능력 자체가 세대 간에 이전되지 못하고 소멸하는 과정입니다. 우리는 이를 세 차원으로 분석합니다: 감각적 단절(체화된 기예가 몸에서 몸으로 전해지지 못함 — Bourdieu의 체화된 자본), 환경적 단절(유랑의 길·마을굿의 마당·장터의 판이 해체됨 — 전승의 서식지 파괴), 제도적 단절('보호'를 위한 제도가 살아있는 실천을 고정된 보존 대상으로 바꿈 — Smith의 AHD). 세 단절은 서로를 강화하는 순환을 이룹니다: 제도가 전승의 서식지를 바꾸고, 서식지가 바뀌면 몸의 전달 방식이 바뀌고, 체화된 경험이 줄면 관심이 잃혀 제도는 '보존'의 논리를 더 강화합니다. 제도가 해결책인 동시에 원인일 수 있다는 것 — 이것이 이 연구가 기존 논의에 더하는 세 번째 차원입니다.",
-                  en: "'Extinction of experience' was proposed by lepidopterist Robert Michael Pyle (1993): when opportunities for direct experience of nature disappear, affection and attention disappear with them; what loses attention falls out of protection, which further shrinks the possibility of experience — Pyle called this 'the cycle of the extinction of experience.' Soga & Gaston (2016) formalized it into two causes — loss of opportunity and loss of orientation — linked by feedback loops, and Christine Rosen (2024) extended it to a techno-social critique in which the human condition is replaced by 'user experience.' This research carries the lineage into intangible cultural heritage and cultural policy. In traditional performing arts, the extinction of experience is the process in which the relational, environmental, and institutional conditions under which embodied artistry was transmitted are dismantled — so that the very capacity to sense, embody, and convey the world in a particular way fails to pass between generations. We analyze it in three dimensions: sensory disconnection (embodied skill no longer passes from body to body — Bourdieu's embodied capital), environmental disconnection (the itinerant circuits, village-ritual grounds, and marketplace arenas where performance lived are dismantled — the destruction of transmission's habitat), and institutional disconnection (institutions meant to 'safeguard' turn living practice into a fixed object of preservation — Smith's AHD). The three reinforce one another in a loop: institutions transform the habitat of transmission; a changed habitat changes how bodies transmit; as embodied experience thins, attention is lost, and policy doubles down on 'preservation.' That institutions can be cause as well as cure — this is the third dimension this research adds to the existing frameworks.",
-                  ja: "「経験の絶滅（extinction of experience）」は、蝶類学者ロバート・マイケル・パイル（Pyle, 1993）が提唱した概念です。自然を直接経験する機会が消えると愛着と関心も消え、関心を失ったものは保護から外れ、経験の可能性はさらに縮む — パイルはこの悪循環を「経験の絶滅の循環」と呼びました。ソガ＆ガストン（2016）はこれを機会の喪失と指向性の喪失という二つの原因とフィードバック・ループとして定式化し、ローゼン（2024）は身体の直接経験が「ユーザー経験」に置き換えられる技術社会の問題へと拡張しました。本研究はこの系譜を無形文化遺産と文化政策の領域へ引き継ぎます。伝統芸能における「経験の絶滅」とは — 身体化された技芸の伝承を支えていた関係的・環境的・制度的条件が解体されることで、特定の仕方で世界を感覚し体現し伝える能力そのものが世代間で受け渡されずに消滅していく過程です。私たちはこれを三つの次元で分析します：感覚的断絶（技芸が体から体へ伝わらない — ブルデューの身体化された資本）、環境的断絶（流浪の道・村祭りの庭・市場の場が解体される — 伝承の生息地の破壊）、制度的断絶（「保護」のための制度が生きた実践を固定された保存対象に変える — スミスのAHD）。三つの断絶は互いを強化する循環をなします。制度が解決策であると同時に原因でもありうる — これが本研究が既存の枠組みに加える第三の次元です。",
-                  zh: "「經驗的滅絕（extinction of experience）」由鱗翅類學者派爾（Pyle, 1993）提出：當直接體驗自然的機會消失，情感與關注也隨之消失；失去關注之物被排除在保護之外，經驗的可能性進一步縮小——派爾稱之為「經驗滅絕的循環」。Soga與Gaston（2016）將其定式化為機會喪失與指向性喪失兩種原因及回饋迴路，羅森（Rosen, 2024）則將其擴展為身體直接經驗被「使用者經驗」取代的技術社會批判。本研究承接此譜系，將其帶入無形文化遺產與文化政策領域。傳統表演藝術中的「經驗滅絕」，是指支撐體化技藝傳承的關係性、環境性、制度性條件被解體，以致以特定方式感知、體現並傳遞世界的能力本身無法在世代間傳承而消亡的過程。我們以三個維度分析：感覺斷裂（技藝無法從身體傳到身體——布迪厄的體化資本）、環境斷裂（流浪之路、村祭之場、市集之판被解體——傳承棲地的破壞）、制度斷裂（以「保護」為名的制度將活的實踐變為固定的保存對象——Smith的AHD）。三種斷裂相互強化、形成循環。制度既可能是解方、也可能是原因——這是本研究為既有框架增添的第三個維度。",
+                  ko: "'경험의 멸종(extinction of experience)'은 나비학자 로버트 마이클 파일(Pyle, 1993)이 제안한 개념입니다. 자연을 직접 경험할 기회가 사라지면 애정과 관심이 함께 사라지고, 관심을 잃은 것은 보호에서 밀려나 다시 경험의 가능성이 줄어든다 — 파일은 이 악순환을 '경험의 멸종 순환'이라 불렀습니다. 소가·개스턴(Soga & Gaston, 2016)은 이를 기회의 상실과 지향성의 상실이라는 두 원인과 피드백 루프 구조로 정식화했고, 크리스틴 로즌(Rosen, 2024)은 몸의 직접 경험이 '사용자 경험'으로 대체되는 기술사회의 문제로 확장했습니다. 이 연구는 이 계보를 이어받아 무형문화유산과 문화정책의 영역으로 가져옵니다. 전통 공연예술에서의 '경험의 멸종'이란 — 체화된 기예의 전승이 이루어지던 관계적·환경적·제도적 조건이 해체됨으로써, 특정한 방식으로 세계를 감각하고 체현하며 전달하는 능력 자체가 세대 간에 이전되지 못하고 소멸하는 과정입니다. 우리는 이를 세 차원으로 분석합니다: 감각적 단절(체화된 기예가 몸에서 몸으로 전해지지 못함 — Bourdieu의 체화된 자본), 환경적 단절(마을굿의 마당(제주), 왕국 해체로 사라진 궁정 무대(류큐), 강제 이주로 흩어진 부락의 의례 마당(대만) — 전승이 살아 있던 환경의 소실), 제도적 단절('보호'를 위한 제도가 살아있는 실천을 고정된 보존 대상으로 바꿈 — Smith의 AHD). 세 단절은 서로를 강화하는 순환을 이룹니다: 제도가 전승의 서식지를 바꾸고, 서식지가 바뀌면 몸의 전달 방식이 바뀌고, 체화된 경험이 줄면 관심이 잃혀 제도는 '보존'의 논리를 더 강화합니다. 제도가 해결책인 동시에 원인이라는 양면성, 그리고 각 공동체가 그것을 극복해 온 대안 — 이것이 이 연구가 기존 논의에 더하는 세 번째 차원입니다.",
+                  en: "'Extinction of experience' was proposed by lepidopterist Robert Michael Pyle (1993): when opportunities for direct experience of nature disappear, affection and attention disappear with them; what loses attention falls out of protection, which further shrinks the possibility of experience — Pyle called this 'the cycle of the extinction of experience.' Soga & Gaston (2016) formalized it into two causes — loss of opportunity and loss of orientation — linked by feedback loops, and Christine Rosen (2024) extended it to a techno-social critique in which the human condition is replaced by 'user experience.' This research carries the lineage into intangible cultural heritage and cultural policy. In traditional performing arts, the extinction of experience is the process in which the relational, environmental, and institutional conditions under which embodied artistry was transmitted are dismantled — so that the very capacity to sense, embody, and convey the world in a particular way fails to pass between generations. We analyze it in three dimensions: sensory disconnection (embodied skill no longer passes from body to body — Bourdieu's embodied capital), environmental disconnection (the village-ritual grounds of Jeju, the court stage that vanished with the fall of the Ryukyu Kingdom, and the village ritual grounds of Taiwan's indigenous communities scattered by forced relocation — the loss of the environments where transmission lived), and institutional disconnection (institutions meant to 'safeguard' turn living practice into a fixed object of preservation — Smith's AHD). The three reinforce one another in a loop: institutions transform the habitat of transmission; a changed habitat changes how bodies transmit; as embodied experience thins, attention is lost, and policy doubles down on 'preservation.' The duality of institutions as cure and cause at once — and the alternatives each community has built to overcome it — this is the third dimension this research adds to the existing frameworks.",
+                  ja: "「経験の絶滅（extinction of experience）」は、蝶類学者ロバート・マイケル・パイル（Pyle, 1993）が提唱した概念です。自然を直接経験する機会が消えると愛着と関心も消え、関心を失ったものは保護から外れ、経験の可能性はさらに縮む — パイルはこの悪循環を「経験の絶滅の循環」と呼びました。ソガ＆ガストン（2016）はこれを機会の喪失と指向性の喪失という二つの原因とフィードバック・ループとして定式化し、ローゼン（2024）は身体の直接経験が「ユーザー経験」に置き換えられる技術社会の問題へと拡張しました。本研究はこの系譜を無形文化遺産と文化政策の領域へ引き継ぎます。伝統芸能における「経験の絶滅」とは — 身体化された技芸の伝承を支えていた関係的・環境的・制度的条件が解体されることで、特定の仕方で世界を感覚し体現し伝える能力そのものが世代間で受け渡されずに消滅していく過程です。私たちはこれを三つの次元で分析します：感覚的断絶（技芸が体から体へ伝わらない — ブルデューの身体化された資本）、環境的断絶（済州の村祭りの庭、王国解体とともに消えた琉球の宮廷舞台、強制移住で散った台湾先住民集落の儀礼の庭 — 伝承が生きていた環境の喪失）、制度的断絶（「保護」のための制度が生きた実践を固定された保存対象に変える — スミスのAHD）。三つの断絶は互いを強化する循環をなします。制度が解決策であると同時に原因でもあるという両面性、そして各共同体がそれを乗り越えてきた代案 — これが本研究が既存の枠組みに加える第三の次元です。",
+                  zh: "「經驗的滅絕（extinction of experience）」由鱗翅類學者派爾（Pyle, 1993）提出：當直接體驗自然的機會消失，情感與關注也隨之消失；失去關注之物被排除在保護之外，經驗的可能性進一步縮小——派爾稱之為「經驗滅絕的循環」。Soga與Gaston（2016）將其定式化為機會喪失與指向性喪失兩種原因及回饋迴路，羅森（Rosen, 2024）則將其擴展為身體直接經驗被「使用者經驗」取代的技術社會批判。本研究承接此譜系，將其帶入無形文化遺產與文化政策領域。傳統表演藝術中的「經驗滅絕」，是指支撐體化技藝傳承的關係性、環境性、制度性條件被解體，以致以特定方式感知、體現並傳遞世界的能力本身無法在世代間傳承而消亡的過程。我們以三個維度分析：感覺斷裂（技藝無法從身體傳到身體——布迪厄的體化資本）、環境斷裂（濟州的村祭之場、隨王國解體而消失的琉球宮廷舞台、因強制遷徙而散落的台灣原住民部落儀禮之場——傳承所生存環境的喪失）、制度斷裂（以「保護」為名的制度將活的實踐變為固定的保存對象——Smith的AHD）。三種斷裂相互強化、形成循環。制度既是解方也是原因的兩面性，以及各社群為克服它而建立的替代方案——這是本研究為既有框架增添的第三個維度。",
                 })}
               </p>
             </div>
@@ -392,6 +392,66 @@ export default function ResearchPage() {
                   <p className="text-xs text-sage font-light">
                     → {theory.connection}
                   </p>
+                </div>
+              ))}
+            </div>
+          </FadeIn>
+
+          {/* 각국의 무형유산 제도 */}
+          <FadeIn delay={0.45}>
+            <h2 className="font-serif text-xl text-deep mb-2 mt-16">
+              {t({ ko: "각국의 무형유산 제도", en: "Intangible Heritage Regimes by Country", ja: "各国の無形遺産制度", zh: "各國無形遺產制度" })}
+            </h2>
+            <p className="text-sm text-earth font-light mb-8">
+              {t({
+                ko: "이 연구가 '제도'라고 부르는 것의 실체입니다. 각 법의 정의·목적과 제정 시기만 간단히 정리합니다.",
+                en: "These are what this research calls 'institutions.' A brief summary of each law's definition, purpose, and enactment.",
+                ja: "本研究が「制度」と呼ぶものの実体です。各法の定義・目的と制定時期を簡潔に整理します。",
+                zh: "這些就是本研究所稱的「制度」。簡要整理各法的定義、目的與制定時期。",
+              })}
+            </p>
+            <div className="space-y-4">
+              {[
+                {
+                  name: t({ ko: "UNESCO 무형문화유산 보호협약 (2003)", en: "UNESCO Convention for the Safeguarding of the Intangible Cultural Heritage (2003)", ja: "ユネスコ無形文化遺産保護条約（2003）", zh: "聯合國教科文組織《保護非物質文化遺產公約》（2003）" }),
+                  desc: t({
+                    ko: "무형유산을 '공동체·집단·개인이 자신의 문화유산으로 인식하는 실천·표상·표현·지식·기술'로 정의합니다. 핵심은 '보호(safeguarding)'가 박제가 아니라 생명력의 보장이어야 하고, 공동체의 참여가 중심이어야 한다는 것입니다. 이 연구가 '무형유산 공동체'라는 말을 쓰는 근거입니다.",
+                    en: "Defines intangible heritage as 'the practices, representations, expressions, knowledge and skills that communities, groups and individuals recognize as part of their cultural heritage.' Its core: safeguarding must guarantee vitality rather than fossilize, with communities at the center. This is the basis for this research's use of 'intangible cultural heritage communities.'",
+                    ja: "無形遺産を「共同体・集団・個人が自らの文化遺産と認識する慣習・表象・表現・知識・技術」と定義します。核心は、保護（safeguarding）が剥製化ではなく生命力の保障であり、共同体の参加が中心であるべきだという点です。",
+                    zh: "將無形遺產定義為「社群、群體與個人視為其文化遺產一部分的實踐、表現形式、知識與技能」。核心在於：保護（safeguarding）應保障生命力而非固化，並以社群參與為中心。",
+                  }),
+                },
+                {
+                  name: t({ ko: "한국 — 무형유산의 보전 및 진흥에 관한 법률 (2015 제정)", en: "Korea — Act on the Safeguarding and Promotion of Intangible Cultural Heritage (enacted 2015)", ja: "韓国 — 無形遺産の保全及び振興に関する法律（2015制定）", zh: "韓國 —《無形遺產保全及振興法》（2015制定）" }),
+                  desc: t({
+                    ko: "문화재보호법에서 무형유산을 분리해 제정했습니다. '원형' 대신 '전형' 개념을 도입해 변화의 여지를 열었고, 보전과 함께 '진흥'을 목적에 넣었습니다. 2024년 국가유산기본법 시행으로 '문화재'라는 말 자체가 '국가유산'으로 바뀌었습니다. 보유자 인정과 전승 지원이 제도의 축입니다.",
+                    en: "Enacted by separating intangible heritage from the Cultural Heritage Protection Act. It replaced 'original form' with the more flexible 'archetype,' and added 'promotion' alongside preservation as its purpose. With the Framework Act on National Heritage in force since 2024, the very word 'cultural property' changed to 'national heritage.' Holder recognition and transmission subsidies are the regime's pillars.",
+                    ja: "文化財保護法から無形遺産を分離して制定。「原形」に代えて「典型」概念を導入して変化の余地を開き、保全とともに「振興」を目的に加えました。2024年の国家遺産基本法施行により「文化財」という言葉自体が「国家遺産」に変わりました。",
+                    zh: "從《文化財保護法》中將無形遺產分離而制定。以較有彈性的「典型」取代「原形」，並在保存之外加入「振興」目的。隨著2024年《國家遺產基本法》施行，「文化財」一詞本身改為「國家遺產」。",
+                  }),
+                },
+                {
+                  name: t({ ko: "일본 — 문화재보호법 (1950)", en: "Japan — Law for the Protection of Cultural Properties (1950)", ja: "日本 — 文化財保護法（1950）", zh: "日本 —《文化財保護法》（1950）" }),
+                  desc: t({
+                    ko: "세계에서 처음으로 무형문화재를 법으로 보호한 사례입니다. 중요무형문화재를 지정하고 그 기예를 체현한 개인을 보유자(이른바 '인간국보')로 인정합니다. 구미오도리는 1972년 — 오키나와가 일본에 반환된 바로 그날 — 이 법에 따라 지정되었습니다.",
+                    en: "The world's first law to protect intangible cultural properties. It designates Important Intangible Cultural Properties and recognizes the individuals who embody them as holders (the so-called 'Living National Treasures'). Kumiodori was designated under this law in 1972 — on the very day Okinawa reverted to Japan.",
+                    ja: "世界で初めて無形文化財を法律で保護した事例です。重要無形文化財を指定し、その技芸を体現した個人を保持者（いわゆる「人間国宝」）として認定します。組踊は1972年 — 沖縄が日本に返還されたまさにその日 — この法律により指定されました。",
+                    zh: "世界上首部以法律保護無形文化財的立法。指定重要無形文化財，並認定體現其技藝的個人為保持者（即「人間國寶」）。組踊於1972年——沖繩回歸日本的同一天——依此法被指定。",
+                  }),
+                },
+                {
+                  name: t({ ko: "대만 — 문화자산보존법 (1982 제정, 2016 전면 개정)", en: "Taiwan — Cultural Heritage Preservation Act (enacted 1982, fully revised 2016)", ja: "台湾 — 文化資産保存法（1982制定、2016全面改正）", zh: "台灣 —《文化資產保存法》（1982制定，2016全面修訂）" }),
+                  desc: t({
+                    ko: "대만은 UNESCO 비회원국이어서 2003 협약에 가입할 수 없고, 이 법으로 자체 무형문화자산 등록 체계를 운영합니다. 2016년 개정에서 무형문화자산 범주를 정비하고 원주민 문화에 관한 규정을 강화했습니다. 별도로 원주민위원회가 원주민 복지·문화 지원을 담당합니다 — 부눈 공동체가 자율성을 위해 거부한 것이 바로 이 지원입니다.",
+                    en: "As Taiwan is not a UNESCO member, it cannot join the 2003 Convention and runs its own registration system for intangible cultural heritage under this act. The 2016 revision reorganized the intangible categories and strengthened provisions on indigenous cultures. Separately, the Council of Indigenous Peoples handles indigenous welfare and cultural support — the very support the Bunun community declined for the sake of its autonomy.",
+                    ja: "台湾はユネスコ非加盟国のため2003年条約に加入できず、この法律により独自の無形文化資産登録体系を運営しています。2016年の改正で無形文化資産の範疇を整備し、先住民文化に関する規定を強化しました。別途、原住民族委員会が先住民の福祉・文化支援を担当します。",
+                    zh: "台灣非聯合國教科文組織會員，無法加入2003年公約，依此法運作自己的無形文化資產登錄體系。2016年修訂整備了無形文化資產範疇，並強化原住民文化相關規定。另設原住民族委員會負責原住民福利與文化支持——布農社群為自主性而婉拒的正是這項支持。",
+                  }),
+                },
+              ].map((law, i) => (
+                <div key={i} className="bg-white rounded-2xl p-6 shadow-[0_2px_20px_rgba(0,0,0,0.04)] border border-earth/8">
+                  <h3 className="text-deep font-medium text-sm mb-2">{law.name}</h3>
+                  <p className="text-sm text-text/70 font-light leading-relaxed">{law.desc}</p>
                 </div>
               ))}
             </div>

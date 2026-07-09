@@ -123,10 +123,10 @@ export default function PosterPage() {
               </h2>
               <p className="font-serif text-[1.05rem] leading-relaxed text-deep">
                 {t({
-                  ko: "전통 공연예술 공동체는 근대화, 식민 통치, 국가 제도, 문화유산 체계, 관광, 세대 변화 속에서 몸의 지식과 감각의 기억을 어떻게 다시 조직하며 살아남아 왔는가?",
-                  en: "How have traditional performing arts communities survived — reorganizing bodily knowledge and sensory memory — through modernization, colonial rule, state institutions, heritage regimes, tourism, and generational change?",
-                  ja: "伝統芸能の共同体は、近代化・植民地支配・国家制度・文化遺産体系・観光・世代交代の中で、体の知識と感覚の記憶をいかに再組織しながら生き延びてきたのか？",
-                  zh: "傳統表演藝術社群如何在現代化、殖民統治、國家制度、文化遺產體系、觀光與世代變遷之中，重新組織身體的知識與感官的記憶而倖存至今？",
+                  ko: "무형유산 공동체는 근대화, 식민 통치, 국가 제도, 문화유산 체계, 관광, 세대 변화 속에서 몸의 지식과 감각의 기억을 어떻게 다시 조직하며 살아남아 왔는가?",
+                  en: "How have intangible cultural heritage communities survived — reorganizing bodily knowledge and sensory memory — through modernization, colonial rule, state institutions, heritage regimes, tourism, and generational change?",
+                  ja: "無形遺産の共同体は、近代化・植民地支配・国家制度・文化遺産体系・観光・世代交代の中で、体の知識と感覚の記憶をいかに再組織しながら生き延びてきたのか？",
+                  zh: "無形遺產社群如何在現代化、殖民統治、國家制度、文化遺產體系、觀光與世代變遷之中，重新組織身體的知識與感官的記憶而倖存至今？",
                 })}
               </p>
               <p className="text-sm text-text/60 font-light mt-4">

@@ -29,10 +29,10 @@ const ways = [
   {
     title: { ko: "자료 제공", en: "Sharing Materials", ja: "資料提供", zh: "提供資料" },
     desc: {
-      ko: "전통 공연예술 공동체에 관한 기록, 사진, 구술, 문헌 — 어떤 형태든 연구를 두텁게 합니다.",
-      en: "Records, photographs, oral histories, documents about traditional performing arts communities — in any form, they thicken this research.",
-      ja: "伝統芸能共同体に関する記録、写真、口述、文献 — どんな形であれ研究を厚くします。",
-      zh: "關於傳統表演藝術社群的紀錄、照片、口述與文獻——無論何種形式，都能讓研究更加厚實。",
+      ko: "무형유산 공동체에 관한 기록, 사진, 구술, 문헌 — 어떤 형태든 연구를 두텁게 합니다.",
+      en: "Records, photographs, oral histories, documents about intangible cultural heritage communities — in any form, they thicken this research.",
+      ja: "無形遺産共同体に関する記録、写真、口述、文献 — どんな形であれ研究を厚くします。",
+      zh: "關於無形遺產社群的紀錄、照片、口述與文獻——無論何種形式，都能讓研究更加厚實。",
     },
   },
   {

@@ -119,8 +119,8 @@ export default function TaiwanPage() {
                 </li>
                 <li className="border-l-2 border-sage/60 pl-4">
                   {t({
-                    ko: "사냥꾼 학교에서는 바람을 몸으로 느끼는 법을 가르친다. 언어와 문서로 완전히 포착되지 않는 체화된 지식이 몸과 장소와 관계 속에서 전승되고 있다.",
-                    en: "At the hunter school, students learn to feel the wind with their bodies. Embodied knowledge that cannot be fully captured in language or documents is transmitted through bodies, places, and relationships.",
+                    ko: "대만 원주민의 사냥꾼 학교(獵人學校)에서는 바람을 몸으로 느끼는 법을 가르친다. 언어와 문서로 완전히 포착되지 않는 체화된 지식이 몸과 장소와 관계 속에서 전승되고 있다.",
+                    en: "At the Hunter School (獵人學校) of Taiwan's indigenous communities, students learn to feel the wind with their bodies. Embodied knowledge that cannot be fully captured in language or documents is transmitted through bodies, places, and relationships.",
                     ja: "ハンター学校では、風を体で感じる方法を教える。言語や文書では完全に捉えられない身体化された知識が、体と場所と関係の中で伝承されている。",
                     zh: "在獵人學校，人們學習用身體感受風。無法完全以語言和文件捕捉的體化知識，正透過身體、場所與關係傳承下去。",
                   })}
