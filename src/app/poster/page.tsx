@@ -10,42 +10,52 @@ const findings = [
   {
     num: "01",
     text: {
-      ko: "세 지역 모두 공식 지원이 불충분한 조건에서 전통이 이어졌다 — 그러나 방식이 달랐다. 제주는 지정 후 위상과 제약이 함께 왔고, 오키나와는 국가지정 후 국가가 아무것도 하지 않았으며, 대만 부눈족은 정부 지원을 거부하고 독립 운영을 선택했다.",
-      en: "In all three regions, traditions survived under insufficient formal support — but differently. In Jeju, designation brought status and constraint together; in Okinawa, the state did nothing after designation; Taiwan's Bunun community refused government funding and chose independence.",
-      ja: "三地域とも公式支援が不十分な条件で伝統が続いた — しかし方式は異なった。済州は指定後に地位と制約が共に訪れ、沖縄は国指定後に国家は何もせず、台湾ブヌン族は政府支援を拒み独立運営を選んだ。",
-      zh: "三個地區的傳統都在官方支援不足的條件下延續——但方式各異。濟州在指定後地位與限制並至；沖繩在國家指定後政府無所作為；台灣布農族則拒絕政府資助、選擇獨立運營。",
+      ko: "제도는 전통의 생존 조건이었지만, 생존을 결정한 것은 공동체의 대응 방식이었다. 제주 칠머리당 영등굿은 지정 후 위상과 제약이 함께 왔고, 오키나와 쿠미오도리는 지정 이후 국가 지원이 거의 없는 채 민간 계보가 무대를 이어왔으며, 대만 부눈 공동체는 자율성을 위해 정부(원주민위원회) 지원을 거부하고 교회 펀딩의 독립 운영을 선택했다.",
+      en: "Institutions were a condition of survival — but what determined survival was how each community responded. In Jeju, designation brought status and constraint together; in Okinawa, private lineages kept the stage alive with little state support after designation; Taiwan's Bunun community refused government support (the Council of Indigenous Peoples) to keep its autonomy and chose independent operation through church funding.",
+      ja: "制度は伝統の生存条件だったが、生存を決めたのは共同体の対応方式だった。済州は指定後に地位と制約が共に訪れ、沖縄は指定後ほぼ国家支援のないまま民間の系譜が舞台をつなぎ、台湾ブヌン共同体は自律性のため政府（原住民族委員会）支援を拒み、教会ファンディングの独立運営を選んだ。",
+      zh: "制度是傳統生存的條件，但決定生存的是社群的應對方式。濟州在指定後地位與限制並至；沖繩在指定後幾乎沒有國家支援，由民間系譜延續舞台；台灣布農社群為自主性而拒絕政府（原住民族委員會）資助，選擇透過教會資金獨立運營。",
     },
     link: null,
   },
   {
     num: "02",
     text: {
-      ko: "관객·단골·공동체 구성원은 전승의 수동적 수혜자가 아니라, 전통을 살아있게 하는 능동적 주체였다.",
-      en: "Audiences, patrons, and community members were not passive beneficiaries of transmission — they were the active agents who kept traditions alive.",
-      ja: "観客・お得意・共同体の構成員は伝承の受動的な受益者ではなく、伝統を生かし続ける能動的な主体だった。",
-      zh: "觀眾、老主顧與社群成員不是傳承的被動受益者，而是讓傳統活著的能動主體。",
+      ko: "전통의 전승은 보유자 개인이 아니라 공동체의 참여를 통해 재생산되었다. 관객·단골·공동체 구성원은 수동적 수혜자가 아니라 전통을 살아있게 하는 능동적 주체였다.",
+      en: "Transmission was reproduced not by individual holders but through the participation of the community. Audiences, patrons, and community members were active agents who kept traditions alive, not passive beneficiaries.",
+      ja: "伝統の伝承は保持者個人ではなく、共同体の参加を通じて再生産された。観客・お得意・共同体の構成員は受動的な受益者ではなく、伝統を生かし続ける能動的な主体だった。",
+      zh: "傳統的傳承不是由保持者個人、而是透過社群的參與而再生產。觀眾、老主顧與社群成員不是被動受益者，而是讓傳統活著的能動主體。",
     },
     link: "/cases/okinawa",
   },
   {
     num: "03",
     text: {
-      ko: "체화된 지식은 언어·악보·문서로 완전히 포착되지 않는다. 전승은 몸과 장소와 관계 속에서 이루어진다.",
-      en: "Embodied knowledge is never fully captured in language, scores, or documents. Transmission happens through bodies, places, and relationships.",
-      ja: "身体化された知識は言語・楽譜・文書では完全に捉えられない。伝承は体と場所と関係の中で行われる。",
-      zh: "體化的知識無法被語言、樂譜與文件完全捕捉。傳承在身體、場所與關係之中進行。",
+      ko: "체화된 지식은 문서가 아니라 공동의 실천과 감각적 경험을 통해 전승되었다. 전승은 몸과 장소와 관계 속에서 이루어진다.",
+      en: "Embodied knowledge was transmitted not through documents but through shared practice and sensory experience. Transmission happens through bodies, places, and relationships.",
+      ja: "身体化された知識は文書ではなく、共同の実践と感覚的経験を通じて伝承された。伝承は体と場所と関係の中で行われる。",
+      zh: "體化的知識不是透過文件、而是透過共同實踐與感官經驗而傳承。傳承在身體、場所與關係之中進行。",
     },
     link: "/cases/jeju",
   },
   {
     num: "04",
     text: {
-      ko: "민간의 힘이 전통을 지켜온 핵심이었다 — 그러나 무한하지 않다. 체화된 실천 중심의 공동체에는 어떤 지속가능성 기제가 필요한가.",
-      en: "Private, civic strength has been the core of survival — but it is not infinite. What sustainability mechanisms do communities organized around embodied practice need?",
-      ja: "民間の力が伝統を守ってきた核心だった — しかし無限ではない。身体化された実践を中心とする共同体には、どんな持続可能性のメカニズムが必要か。",
-      zh: "民間的力量一直是守護傳統的核心——但它並非無限。以體化實踐為中心的社群，需要怎樣的永續機制？",
+      ko: "민간의 참여는 전통의 지속을 가능하게 하는 핵심 기반이었지만, 그 자체만으로는 지속가능성을 보장하지 않았다. 체화된 실천 중심의 공동체에는 어떤 지속가능성 기제가 필요한가.",
+      en: "Private participation was the key foundation of survival — but by itself it did not guarantee sustainability. What sustainability mechanisms do communities organized around embodied practice need?",
+      ja: "民間の参加は伝統の持続を可能にする核心的基盤だったが、それ自体では持続可能性を保障しなかった。身体化された実践を中心とする共同体には、どんな持続可能性のメカニズムが必要か。",
+      zh: "民間的參與是讓傳統得以持續的關鍵基礎，但僅靠它本身並不能保障永續性。以體化實踐為中心的社群，需要怎樣的永續機制？",
     },
     link: "/cases/taiwan",
+  },
+  {
+    num: "05",
+    text: {
+      ko: "(가설) 제도와 공동체는 대립이 아니라 상호보완적인 역할을 수행한다. 전통의 형태를 지키는 것이 제도와 시스템의 영역이라면, 그 의미를 살아있게 하는 것은 민간 — 제3섹터 — 의 영역이다.",
+      en: "(Hypothesis) Institutions and communities play complementary roles rather than opposed ones. If keeping a tradition's form is the domain of institutions and systems, keeping its meaning alive is the domain of the private sphere — the third sector.",
+      ja: "（仮説）制度と共同体は対立ではなく、相互補完的な役割を果たす。伝統の形を守ることが制度とシステムの領域なら、その意味を生かし続けることは民間 — 第3セクター — の領域である。",
+      zh: "（假說）制度與社群不是對立，而是扮演互補的角色。守住傳統形態是制度與系統的領域，讓其意義活著則是民間——第三部門——的領域。",
+    },
+    link: "/research",
   },
 ];
 
@@ -131,10 +141,10 @@ export default function PosterPage() {
               </p>
               <p className="text-sm text-text/60 font-light mt-4">
                 {t({
-                  ko: "생존전통은 새로운 이론 개념이 아니다. 하나의 질문이다. 이 연구는 보존을 부정하지 않는다 — 생존전통은 보존의 반대말이 아니다.",
-                  en: "Surviving Traditions is not a new theoretical concept. It is a question. This research does not reject preservation — Surviving Traditions is not the opposite of preservation.",
-                  ja: "「生存する伝統」は新しい理論概念ではない。一つの問いだ。この研究は保存を否定しない — 生存する伝統は保存の反対語ではない。",
-                  zh: "「倖存的傳統」不是新的理論概念，而是一個問題。本研究不否定保存——倖存的傳統不是保存的反義詞。",
+                  ko: "생존전통은 하나의 질문이다. 이 연구는 보존정책을 부정하지 않는다 — 생존전통은 보존의 반대말이 아니다.",
+                  en: "Surviving Traditions is a question. This research does not reject safeguarding policy — Surviving Traditions is not the opposite of preservation.",
+                  ja: "「生存する伝統」は一つの問いだ。この研究は保存政策を否定しない — 生存する伝統は保存の反対語ではない。",
+                  zh: "「倖存的傳統」是一個問題。本研究不否定保存政策——倖存的傳統不是保存的反義詞。",
                 })}
               </p>
             </div>
@@ -217,10 +227,10 @@ export default function PosterPage() {
           <FadeIn delay={0.4}>
             <p className="text-xs text-text/40">
               {t({
-                ko: "이 페이지의 내용은 포스터(검토용 v1.2)와 연동됩니다. 인용과 관찰은 잠정본이며, 전사본 확정 후 갱신됩니다.",
-                en: "This page mirrors the poster (review draft v1.2). Quotations and observations are provisional and will be updated once transcripts are finalized.",
-                ja: "このページの内容はポスター（検討用v1.2）と連動しています。引用と観察は暫定版であり、書き起こし確定後に更新されます。",
-                zh: "本頁內容與海報（審閱版v1.2）連動。引文與觀察為暫定版本，逐字稿確定後將更新。",
+                ko: "이 페이지의 내용은 발표 포스터와 연동됩니다. 인용과 관찰은 잠정본이며, 인터뷰 전사본의 참여자 검증(member checking) 완료 후 갱신됩니다.",
+                en: "This page mirrors the conference poster. Quotations and observations are provisional and will be updated once member checking of the interview transcripts is complete.",
+                ja: "このページの内容は発表ポスターと連動しています。引用と観察は暫定版であり、インタビュー書き起こしのメンバーチェッキング完了後に更新されます。",
+                zh: "本頁內容與發表海報連動。引文與觀察為暫定版本，訪談逐字稿的參與者檢核（member checking）完成後將更新。",
               })}
             </p>
           </FadeIn>
