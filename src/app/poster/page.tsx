@@ -11,7 +11,7 @@ const findings = [
     num: "01",
     text: {
       ko: "제도는 전통의 생존 조건이었지만, 생존을 결정한 것은 공동체의 대응 방식이었다. 제주 칠머리당 영등굿은 지정 후 위상과 제약이 함께 왔고, 오키나와 쿠미오도리는 지정 이후 국가 지원이 거의 없는 채 민간 계보가 무대를 이어왔으며, 대만 부눈 공동체는 자율성을 위해 정부(원주민위원회) 지원을 거부하고 교회 펀딩의 독립 운영을 선택했다.",
-      en: "Institutions were a condition of survival — but what determined survival was how each community responded. In Jeju, designation brought status and constraint together; in Okinawa, private lineages kept the stage alive with little state support after designation; Taiwan's Bunun community refused government support (the Council of Indigenous Peoples) to keep its autonomy and chose independent operation through church funding.",
+      en: "Institutions were a condition of survival — but what determined survival was how each community responded. In Jeju, designation brought status and constraint together; in Okinawa, interviewees described post-designation support as limited — private lineages kept the stage alive; the Bunun community examined in this study declined government support (the Council of Indigenous Peoples) to keep its autonomy and chose independent operation through church funding.",
       ja: "制度は伝統の生存条件だったが、生存を決めたのは共同体の対応方式だった。済州は指定後に地位と制約が共に訪れ、沖縄は指定後ほぼ国家支援のないまま民間の系譜が舞台をつなぎ、台湾ブヌン共同体は自律性のため政府（原住民族委員会）支援を拒み、教会ファンディングの独立運営を選んだ。",
       zh: "制度是傳統生存的條件，但決定生存的是社群的應對方式。濟州在指定後地位與限制並至；沖繩在指定後幾乎沒有國家支援，由民間系譜延續舞台；台灣布農社群為自主性而拒絕政府（原住民族委員會）資助，選擇透過教會資金獨立運營。",
     },
@@ -41,7 +41,7 @@ const findings = [
     num: "04",
     text: {
       ko: "민간의 참여는 전통의 지속을 가능하게 하는 핵심 기반이었지만, 그 자체만으로는 지속가능성을 보장하지 않았다. 체화된 실천 중심의 공동체에는 어떤 지속가능성 기제가 필요한가.",
-      en: "Private participation was the key foundation of survival — but by itself it did not guarantee sustainability. What sustainability mechanisms do communities organized around embodied practice need?",
+      en: "Across the three cases examined, private participation emerged as a key foundation of survival — but by itself it did not guarantee sustainability. What sustainability mechanisms do communities organized around embodied practice need?",
       ja: "民間の参加は伝統の持続を可能にする核心的基盤だったが、それ自体では持続可能性を保障しなかった。身体化された実践を中心とする共同体には、どんな持続可能性のメカニズムが必要か。",
       zh: "民間的參與是讓傳統得以持續的關鍵基礎，但僅靠它本身並不能保障永續性。以體化實踐為中心的社群，需要怎樣的永續機制？",
     },
