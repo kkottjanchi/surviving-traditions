@@ -68,7 +68,7 @@ export default function TeamPage() {
       description: t({
         ko: "전통연희 이수자(국가무형유산). 꼭두각시놀음 인형극을 중심으로 활동하며, 풍물 교육 15년 — 현장에서 전통예술 저변의 변화를 지켜봐 온 교육자의 눈으로 전승을 본다.",
         en: "Certified transmitter of Korean traditional performance (National Intangible Cultural Heritage), focusing on Kkokdugaksi Noreum puppet theatre. Fifteen years of Pungmul education — sees transmission through the eyes of an educator who has watched the field change.",
-        pt: "Transmissor certificado de artes performativas tradicionais coreanas (Património Cultural Imaterial Nacional), centrado no teatro de marionetas Kkokdugaksi Noreum. Quinze anos de ensino de Pungmul — vê a transmissão com os olhos de um educador que acompanhou as mudanças no terreno.",
+        pt: "Transmissora certificada de artes performativas tradicionais coreanas (Património Cultural Imaterial Nacional), centrada no teatro de marionetas Kkokdugaksi Noreum. Quinze anos de ensino de Pungmul — vê a transmissão com os olhos de uma educadora que acompanhou as mudanças no terreno.",
         ja: "伝統演戯履修者（国家無形遺産）。コクドゥガクシノルム（人形劇）を中心に活動し、プンムル教育15年 — 現場の変化を見つめてきた教育者の目で伝承を見る。",
         zh: "傳統演戲履修者（國家無形遺產），以木偶戲（Kkokdugaksi Noreum）為中心活動。農樂教育15年——以長期觀察現場變化的教育者之眼看待傳承。",
       }),

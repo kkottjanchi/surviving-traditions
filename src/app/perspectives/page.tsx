@@ -32,7 +32,7 @@ export default function PerspectivesPage() {
                 {t({
                   ko: "같은 현장, 같은 전통을 두고 멤버들이 각자의 전문성과 관점으로 글을 씁니다. 풍물 교육자의 눈, 연출가의 눈, 연구자의 눈 — 시각이 다르면 보이는 것도 다릅니다.",
                   en: "Members write about the same fieldwork and traditions from their own expertise and perspective. The eye of a Pungmul educator, a director, a researcher — different perspectives reveal different things.",
-                  pt: "Os membros escrevem sobre o mesmo trabalho de campo e as mesmas tradições a partir da sua própria especialidade e perspetiva. O olhar de um educador de Pungmul, de um encenador, de um investigador — perspetivas diferentes revelam coisas diferentes.",
+                  pt: "Os membros escrevem sobre o mesmo trabalho de campo e as mesmas tradições a partir da sua própria especialidade e perspetiva. O olhar de uma educadora de Pungmul, de um encenador, de uma investigadora — perspetivas diferentes revelam coisas diferentes.",
                   ja: "同じ現場、同じ伝統について、メンバーがそれぞれの専門性と観点から文章を書きます。プンムル教育者の目、演出家の目、研究者の目 — 視点が違えば見えるものも違います。",
                   zh: "成員們就同一現場、同一傳統，各以自身的專業與視角書寫。農樂教育者的眼光、導演的眼光、研究者的眼光——視角不同，所見自然不同。",
                 })}
