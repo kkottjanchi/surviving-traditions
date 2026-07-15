@@ -105,54 +105,7 @@ function DonateBlock() {
         })}
       </p>
 
-      {/* 국내 계좌 */}
-      <div className="bg-white/8 rounded-xl p-5 mb-4">
-        <p className="text-xs text-white/50 mb-1">
-          {t({ ko: "국내 후원 계좌", en: "Korean bank account (KRW)", pt: "Conta bancária coreana (KRW)", ja: "韓国国内の支援口座", zh: "韓國國內支持帳戶" })}
-        </p>
-        <p className="text-lg font-medium tracking-wide mb-4">
-          {BANK_NAME} {ACCOUNT_DISPLAY}
-          <span className="text-sm text-white/50 font-light"> · 최샘이</span>
-        </p>
-        <div className="flex flex-wrap gap-2 mb-3">
-          <button
-            onClick={copyAccount}
-            className="bg-white text-deep text-sm font-medium px-5 py-2.5 rounded-full hover:bg-warm transition-colors"
-          >
-            {copied
-              ? t({ ko: "복사됐어요", en: "Copied!", pt: "Copiado!", ja: "コピーしました", zh: "已複製" })
-              : t({ ko: "계좌번호 복사", en: "Copy account number", pt: "Copiar número de conta", ja: "口座番号をコピー", zh: "複製帳號" })}
-          </button>
-          <button
-            onClick={() => tossSend()}
-            className="bg-accent text-white text-sm font-medium px-5 py-2.5 rounded-full hover:bg-earth transition-colors"
-          >
-            {t({ ko: "토스로 바로 보내기", en: "Send via Toss", pt: "Enviar via Toss", ja: "Tossですぐ送る", zh: "用Toss立即匯款" })}
-          </button>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          {presets.map((p) => (
-            <button
-              key={p.amount}
-              onClick={() => tossSend(p.amount)}
-              className="border border-white/25 text-white/80 text-xs px-3.5 py-2 rounded-full hover:bg-white/10 transition-colors"
-            >
-              {t(p.label)}
-            </button>
-          ))}
-        </div>
-        <p className="text-[0.7rem] text-white/35 mt-3">
-          {t({
-            ko: "토스 버튼은 토스 앱이 설치된 휴대폰에서 열립니다. 다른 은행 앱에서는 계좌번호를 복사해 보내 주세요.",
-            en: "The Toss button opens on phones with the Toss app installed. From other banking apps, copy the account number.",
-            pt: "O botão Toss abre em telemóveis com a aplicação Toss instalada. A partir de outras aplicações bancárias, copie o número de conta.",
-            ja: "TossボタンはTossアプリがインストールされたスマートフォンで開きます。他の銀行アプリでは口座番号をコピーしてください。",
-            zh: "Toss按鈕在安裝了Toss應用的手機上開啟。其他銀行應用請複製帳號匯款。",
-          })}
-        </p>
-      </div>
-
-      {/* 해외 후원 — PayPal */}
+      {/* PayPal — 대표 후원 수단 */}
       <div className="bg-white/8 rounded-xl p-5">
         <p className="text-xs text-white/50 mb-1">
           {t({ ko: "해외에서 후원하기 (PayPal · 카드)", en: "Support from abroad (PayPal · Card)", pt: "Apoiar a partir do estrangeiro (PayPal · Cartão)", ja: "海外からの支援（PayPal・カード）", zh: "海外支持（PayPal・信用卡）" })}
@@ -283,10 +236,10 @@ export default function SupportPage() {
               </p>
               <div className="flex flex-wrap gap-3">
                 <a
-                  href="mailto:saemyi@gmail.com"
+                  href="mailto:kccf.rpt@gmail.com"
                   className="inline-block bg-white text-deep text-sm px-5 py-2.5 rounded-full hover:bg-warm transition-colors"
                 >
-                  saemyi@gmail.com
+                  kccf.rpt@gmail.com
                 </a>
                 <Link
                   href="/join"

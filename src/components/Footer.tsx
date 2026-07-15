@@ -35,7 +35,7 @@ export default function Footer() {
       </nav>
       <p className="text-xs text-white/40 mb-8">
         {t({
-          ko: "이 연구는 개인 후원으로 이어집니다 — 카카오뱅크 3333-16-6488983",
+          ko: "이 연구는 개인 후원으로 이어집니다 — PayPal: paypal.me/ssohap",
           en: "This research continues through individual support — see the Support page",
           pt: "Esta investigação continua graças ao apoio individual — consulte a página Apoiar",
           ja: "この研究は個人の支援によって続いています — 支援ページへ",

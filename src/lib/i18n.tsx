@@ -4,6 +4,7 @@ import {
   createContext,
   useContext,
   useState,
+  useEffect,
   useCallback,
   type ReactNode,
 } from "react";
@@ -18,8 +19,29 @@ const LangContext = createContext<{
   setLocale: () => {},
 });
 
+const SUPPORTED: Locale[] = ["ko", "en", "ja", "zh", "pt"];
+
 export function LangProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocale] = useState<Locale>("ko");
+  const [locale, setLocaleState] = useState<Locale>("en");
+
+  useEffect(() => {
+    const saved = window.localStorage.getItem("st-locale") as Locale | null;
+    if (saved && SUPPORTED.includes(saved)) {
+      setLocaleState(saved);
+      return;
+    }
+    const nav = window.navigator.language.toLowerCase();
+    const detected = SUPPORTED.find((l) => nav.startsWith(l));
+    setLocaleState(detected ?? "en");
+  }, []);
+
+  const setLocale = useCallback((l: Locale) => {
+    setLocaleState(l);
+    try {
+      window.localStorage.setItem("st-locale", l);
+    } catch {}
+  }, []);
+
   return (
     <LangContext.Provider value={{ locale, setLocale }}>
       {children}

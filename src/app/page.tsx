@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import FadeIn from "@/components/FadeIn";
 import { T, useT } from "@/lib/i18n";
 import LangBanner from "@/components/LangBanner";
+import ExploreMap from "@/components/ExploreMap";
 
 const locations = [
   { name: "Jeju", sub: "제주", href: "/cases/jeju" },
@@ -147,6 +148,8 @@ export default function Home() {
           </FadeIn>
         </div>
       </section>
+
+      <ExploreMap />
 
       {/* About 미리보기 */}
       <section className="py-20 px-6 max-w-3xl mx-auto">
