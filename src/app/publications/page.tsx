@@ -28,36 +28,39 @@ export default function PublicationsPage() {
       title: t({
         ko: "제주사회적기업에 내재된 사회적기업가정신에 대한 고찰",
         en: "A Study on Social Entrepreneurship Embedded in Jeju Social Enterprises",
+        pt: "Um estudo sobre o empreendedorismo social incorporado nas empresas sociais de Jeju",
         ja: "済州社会的企業に内在する社会的企業家精神に関する考察",
         zh: "探討濟州社會企業內在的社會企業精神",
       }),
       authors: "최문영·최샘이·오민정",
       journal: "경상논총 43(3), 83-108",
-      index: t({ ko: "KCI 등재", en: "KCI Indexed", ja: "KCI収録", zh: "KCI收錄" }),
+      index: t({ ko: "KCI 등재", en: "KCI Indexed", pt: "Indexado na KCI", ja: "KCI収録", zh: "KCI收錄" }),
     },
     {
       year: "2025",
       title: t({
         ko: "제주도 사회적기업의 관계적 가치 실천에 관한 사례연구",
         en: "A Case Study on the Practice of Relational Values in Jeju Social Enterprises",
+        pt: "Um estudo de caso sobre a prática de valores relacionais nas empresas sociais de Jeju",
         ja: "済州島社会的企業の関係的価値実践に関する事例研究",
         zh: "濟州島社會企業關係性價值實踐之個案研究",
       }),
       authors: "최샘이·최문영·오민정",
       journal: "경상논총",
-      index: t({ ko: "KCI 등재", en: "KCI Indexed", ja: "KCI収録", zh: "KCI收錄" }),
+      index: t({ ko: "KCI 등재", en: "KCI Indexed", pt: "Indexado na KCI", ja: "KCI収録", zh: "KCI收錄" }),
     },
     {
       year: "2025",
       title: t({
         ko: "디지털 사회혁신을 통한 포용적 관광 전략",
         en: "Inclusive Tourism Strategy through Digital Social Innovation",
+        pt: "Estratégia de turismo inclusivo através da inovação social digital",
         ja: "デジタル社会革新を通じた包摂的観光戦略",
         zh: "透過數位社會創新的包容性觀光策略",
       }),
       authors: "최샘이·최문영·오민정",
       journal: "한국디지털정책학회지",
-      index: t({ ko: "KCI 등재 · 우수논문상", en: "KCI Indexed · Excellence Award", ja: "KCI収録・優秀論文賞", zh: "KCI收錄・優秀論文獎" }),
+      index: t({ ko: "KCI 등재 · 우수논문상", en: "KCI Indexed · Excellence Award", pt: "Indexado na KCI · Prémio de Excelência", ja: "KCI収録・優秀論文賞", zh: "KCI收錄・優秀論文獎" }),
     },
   ];
 
@@ -71,7 +74,7 @@ export default function PublicationsPage() {
               Publications
             </h1>
             <p className="text-earth font-light mb-12">
-              {t({ ko: "학술 발표 및 논문", en: "Papers & Presentations", ja: "発表論文・資料", zh: "發表論文與資料" })}
+              {t({ ko: "학술 발표 및 논문", en: "Papers & Presentations", pt: "Artigos e apresentações", ja: "発表論文・資料", zh: "發表論文與資料" })}
             </p>
           </FadeIn>
 

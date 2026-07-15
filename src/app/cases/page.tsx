@@ -13,7 +13,7 @@ const cases = [
     slug: "jeju",
     tag: "Jeju, Korea",
     title: "제주 — 칠머리당 영등굿",
-    sub: "Chilmeori-dang Yeongdeung-gut",
+    sub: "Chilmeoridang Yeongdeung-gut",
     body: "영등굿은 바다에서 일하는 사람들의 삶과 분리되지 않는 생활이었다고 이야기된다. 1980년 국가 지정, 2009년 UNESCO 등재 — 그 전후로 무엇이 달라졌는가.",
     keywords: ["UNESCO ICH 2009", "정착형 생존", "의례", "단골 공동체"],
     status: "현장 답사 완료 (2026.03.31-04.02)",

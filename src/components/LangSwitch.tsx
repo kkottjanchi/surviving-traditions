@@ -7,13 +7,14 @@ const langs: { code: Locale; label: string }[] = [
   { code: "en", label: "EN" },
   { code: "ja", label: "日" },
   { code: "zh", label: "中" },
+  { code: "pt", label: "PT" },
 ];
 
 export default function LangSwitch() {
   const { locale, setLocale } = useLang();
 
   return (
-    <div className="flex gap-1">
+    <div className="flex gap-1 items-center">
       {langs.map((l) => (
         <button
           key={l.code}

@@ -8,7 +8,7 @@ import {
   type ReactNode,
 } from "react";
 
-export type Locale = "ko" | "en" | "ja" | "zh";
+export type Locale = "ko" | "en" | "ja" | "zh" | "pt";
 
 const LangContext = createContext<{
   locale: Locale;
@@ -35,13 +35,13 @@ type Messages = Partial<Record<Locale, string>>;
 
 export function T({ k, fallback }: { k: Messages; fallback?: string }) {
   const { locale } = useLang();
-  return <>{k[locale] || k.ko || fallback || ""}</>;
+  return <>{k[locale] || k.en || k.ko || fallback || ""}</>;
 }
 
 export function useT() {
   const { locale } = useLang();
   return useCallback(
-    (messages: Messages) => messages[locale] || messages.ko || "",
+    (messages: Messages) => messages[locale] || messages.en || messages.ko || "",
     [locale]
   );
 }
