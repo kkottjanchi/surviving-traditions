@@ -7,6 +7,7 @@ import FadeIn from "@/components/FadeIn";
 import { T, useT } from "@/lib/i18n";
 import LangBanner from "@/components/LangBanner";
 import ExploreMap from "@/components/ExploreMap";
+import Strata from "@/components/Strata";
 
 const locations = [
   { name: "Jeju", sub: "제주", href: "/cases/jeju" },
@@ -95,9 +96,9 @@ export default function Home() {
 
       {/* Hero */}
       <section className="min-h-[92vh] flex flex-col justify-center items-center text-center px-6 pt-10 pb-16 bg-gradient-to-b from-cream to-warm relative overflow-hidden">
+        {/* 흐린 원형 블롭 대신 발굴 단면의 지층선 */}
         <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-0 left-[20%] w-[40vw] h-[40vw] rounded-full bg-accent/10 blur-3xl" />
-          <div className="absolute bottom-0 right-[20%] w-[30vw] h-[30vw] rounded-full bg-sage/8 blur-3xl" />
+          <Strata className="absolute inset-x-0 bottom-0 w-full h-[34%]" />
         </div>
         <div className="relative z-10 max-w-2xl">
           <FadeIn>
@@ -277,6 +278,14 @@ export default function Home() {
             </FadeIn>
           ))}
         </div>
+        <FadeIn delay={0.3} className="mt-8 text-center">
+          <Link
+            href="/compare"
+            className="text-sm text-earth border-b border-dotted border-earth/40 hover:border-earth transition-colors"
+          >
+            <T k={{ ko: "세 사례 나란히 보기 →", en: "See the three cases side by side →", pt: "Ver os três casos lado a lado →", ja: "三つの事例を並べて見る →", zh: "並列查看三個案例 →" }} />
+          </Link>
+        </FadeIn>
       </section>
 
       {/* Team 미리보기 */}

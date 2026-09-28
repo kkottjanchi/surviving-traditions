@@ -213,6 +213,10 @@ export default function PosterPage() {
                     label: { ko: "대만 — 등재되지 않은 전통", en: "Taiwan — Traditions Outside the List", pt: "Taiwan — Tradições Fora da Lista", ja: "台湾 — 登録されない伝統", zh: "台灣——未被列名的傳統" },
                   },
                   {
+                    href: "/compare",
+                    label: { ko: "세 사례 나란히 보기", en: "The Three Cases Side by Side", pt: "Os Três Casos Lado a Lado", ja: "三つの事例を並べて見る", zh: "並列查看三個案例" },
+                  },
+                  {
                     href: "/fieldwork",
                     label: { ko: "현장 기록", en: "Fieldwork Records", pt: "Registos de Terreno", ja: "現地記録", zh: "田野記錄" },
                   },

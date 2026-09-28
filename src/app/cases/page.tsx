@@ -53,6 +53,12 @@ export default function CasesPage() {
               세 개의 섬, 세 가지 생존 방식. 각 사례는 독립적이면서도
               &lsquo;제도와 자생력&rsquo;이라는 공통 질문으로 연결됩니다.
             </p>
+            <Link
+              href="/compare"
+              className="inline-block -mt-6 mb-12 text-sm text-earth border-b border-dotted border-earth/40 hover:border-earth transition-colors"
+            >
+              세 사례 나란히 보기 · Side by side →
+            </Link>
           </FadeIn>
 
           <div className="grid grid-cols-1 gap-6">

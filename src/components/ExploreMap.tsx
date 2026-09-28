@@ -29,6 +29,18 @@ const items = [
     },
   },
   {
+    href: "/compare",
+    icon: "▥",
+    title: { ko: "나란히 보기", en: "Side by Side", pt: "Lado a Lado", ja: "並べて見る", zh: "並列比較" },
+    desc: {
+      ko: "세 사례를 같은 기준으로 한 화면에 — 제도의 자리, 연도, 현장의 목소리, 열린 질문",
+      en: "The three cases on one page, read along the same layers — institutional position, key years, voices from the field, open questions.",
+      pt: "Os três casos numa só página, lidos pelas mesmas camadas — posição institucional, anos-chave, vozes do terreno, questões em aberto.",
+      ja: "三つの事例を同じ基準で一画面に — 制度上の位置、年、現場の声、開かれた問い。",
+      zh: "以同一標準在一頁並列三個案例——制度位置、關鍵年份、田野之聲、開放性問題。",
+    },
+  },
+  {
     href: "/poster",
     icon: "▤",
     title: { ko: "ISTR 발표", en: "ISTR Presentation", pt: "Apresentação ISTR", ja: "ISTR発表", zh: "ISTR發表" },
@@ -82,36 +94,51 @@ export default function ExploreMap() {
   const t = useT();
 
   return (
-    <section className="py-16 px-6 bg-white/60">
-      <div className="max-w-5xl mx-auto">
-        <p className="text-xs text-sage uppercase tracking-widest mb-2 text-center">
-          {t({ ko: "무엇부터 볼까요?", en: "Where would you like to start?", pt: "Por onde quer começar?", ja: "何からご覧になりますか？", zh: "從哪裡開始？" })}
-        </p>
-        <h2 className="font-serif text-2xl text-deep text-center mb-8">
-          {t({
-            ko: "이 아카이브가 담고 있는 것",
-            en: "What this archive holds",
-            pt: "O que este arquivo contém",
-            ja: "このアーカイブが収めているもの",
-            zh: "這個檔案庫收藏的內容",
-          })}
-        </h2>
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {items.map((it) => (
-            <Link
-              key={it.href}
-              href={it.href}
-              className="block bg-white rounded-2xl p-6 border border-earth/10 hover:border-accent/50 hover:-translate-y-0.5 transition-all shadow-[0_2px_12px_rgba(44,36,22,0.04)]"
-            >
-              <div className="flex items-center gap-2 mb-2">
-                <span className="text-accent" aria-hidden>{it.icon}</span>
-                <span className="font-medium text-deep">{t(it.title)}</span>
-              </div>
-              <p className="text-sm font-light text-text/65 leading-relaxed">{t(it.desc)}</p>
-              <p className="text-xs text-earth mt-3">→</p>
-            </Link>
-          ))}
+    // 카드 격자 대신 번호 붙은 목차(index) — 발굴 기록의 층위 목록처럼 읽히도록
+    <section className="py-16 md:py-24 px-5 sm:px-6 border-t border-earth/15">
+      <div className="max-w-5xl mx-auto grid gap-10 md:grid-cols-[16rem_1fr] md:gap-14">
+        <div className="md:sticky md:top-24 md:self-start">
+          <p className="text-[0.72rem] text-sage uppercase tracking-[0.18em] mb-3">
+            {t({ ko: "무엇부터 볼까요?", en: "Where would you like to start?", pt: "Por onde quer começar?", ja: "何からご覧になりますか？", zh: "從哪裡開始？" })}
+          </p>
+          <h2 className="font-serif text-[clamp(1.6rem,3.5vw,2.2rem)] leading-tight text-deep">
+            {t({
+              ko: "이 아카이브가 담고 있는 것",
+              en: "What this archive holds",
+              pt: "O que este arquivo contém",
+              ja: "このアーカイブが収めているもの",
+              zh: "這個檔案庫收藏的內容",
+            })}
+          </h2>
         </div>
+        <ol className="border-t border-earth/20">
+          {items.map((it, i) => (
+            <li key={it.href} className="border-b border-earth/20">
+              <Link
+                href={it.href}
+                className="group grid grid-cols-[2.5rem_1fr_auto] gap-x-4 items-baseline py-5 md:py-6"
+              >
+                <span className="font-serif italic text-accent text-sm tabular" aria-hidden>
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <span className="min-w-0">
+                  <span className="block text-deep font-medium text-[1.05rem] group-hover:text-earth transition-colors">
+                    {t(it.title)}
+                  </span>
+                  <span className="block mt-1 text-sm font-light text-text/65 leading-relaxed">
+                    {t(it.desc)}
+                  </span>
+                </span>
+                <span
+                  aria-hidden
+                  className="text-earth/60 group-hover:text-accent group-hover:translate-x-1 transition-all"
+                >
+                  →
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   );

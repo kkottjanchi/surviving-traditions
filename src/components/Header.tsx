@@ -8,6 +8,7 @@ const navItems = [
   { href: "/about", label: "About" },
   { href: "/research", label: "Research" },
   { href: "/cases", label: "Cases" },
+  { href: "/compare", label: "Compare" },
   { href: "/poster", label: "Poster" },
   { href: "/fieldwork", label: "Fieldwork" },
   { href: "/support", label: "Support" },
@@ -32,7 +33,7 @@ export default function Header() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-earth/10">
-      <div className="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 h-14 flex items-center justify-between gap-4">
         {/* 언어 전환 */}
         <div className="flex items-center gap-3">
           <LangSwitch />
@@ -42,7 +43,8 @@ export default function Header() {
         </div>
 
         {/* 데스크톱 내비게이션 */}
-        <nav className="hidden md:flex items-center gap-5">
+        {/* 메뉴 10개 — 한 줄에 다 들어가는 xl부터 펼치고, 그 아래는 햄버거 메뉴 */}
+        <nav className="hidden xl:flex items-center gap-4">
           {navItems.map((item) =>
             item.href === "/support" ? (
               <Link
@@ -82,7 +84,7 @@ export default function Header() {
           </button>
           <button
             onClick={() => setMenuOpen(!menuOpen)}
-            className="md:hidden w-8 h-8 flex items-center justify-center text-earth"
+            className="xl:hidden w-8 h-8 flex items-center justify-center text-earth"
             aria-label="메뉴"
           >
             {menuOpen ? "\u2715" : "\u2630"}
@@ -92,7 +94,7 @@ export default function Header() {
 
       {/* 모바일 메뉴 */}
       {menuOpen && (
-        <nav className="md:hidden bg-cream border-t border-earth/10 px-4 py-4">
+        <nav className="xl:hidden bg-cream border-t border-earth/10 px-4 py-4">
           {navItems.map((item) => (
             <Link
               key={item.href}
