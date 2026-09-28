@@ -35,6 +35,11 @@ export function LangProvider({ children }: { children: ReactNode }) {
     setLocaleState(detected ?? "en");
   }, []);
 
+  // 현재 언어를 <html lang>에 반영 — 스크린리더 발음, 한국어 어절 줄바꿈(globals.css)에 쓰임
+  useEffect(() => {
+    document.documentElement.lang = locale === "zh" ? "zh-Hant" : locale;
+  }, [locale]);
+
   const setLocale = useCallback((l: Locale) => {
     setLocaleState(l);
     try {
