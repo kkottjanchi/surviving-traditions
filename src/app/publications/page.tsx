@@ -12,13 +12,45 @@ export default function PublicationsPage() {
     {
       type: "Conference",
       year: "2026",
+      title: "Surviving Together",
+      subtitle: t({
+        ko: "남사당놀이와 제주칠머리당영등굿의 공동체 부양 방식 비교",
+        en: "Comparing How Communities Sustain Namsadang Nori and the Jeju Chilmeoridang Yeongdeunggut",
+        pt: "Comparação das formas como as comunidades sustentam o Namsadang Nori e o Yeongdeunggut de Chilmeoridang, em Jeju",
+        ja: "男寺党ノリと済州チルモリダン・ヨンドゥングッにおける共同体の支え方の比較",
+        zh: "男寺黨戲與濟州七頭堂靈登儀式的社群扶持方式比較",
+      }),
+      authors: "SEMI CHOI",
+      venue:
+        "20th ICA Asia-Pacific Research Conference, “Transforming Cooperatives for the Future” — Monash University, Melbourne, Australia (October 6–7, 2026)",
+      track:
+        "Hosted by Mutual Value Lab, Impact Labs, Monash Business School · In partnership with ICA-AP Committee on Cooperative Research (CCR) and the Business Council of Cooperatives and Mutuals (BCCM)",
+      format: t({
+        ko: "온라인 발표 (발표확인서 수령)",
+        en: "Online presentation (certificate of presentation issued)",
+        pt: "Apresentação online (certificado de apresentação emitido)",
+        ja: "オンライン発表（発表確認書受領）",
+        zh: "線上發表（已獲發表證明）",
+      }),
+      status: t({ ko: "발표 완료", en: "Presented", pt: "Apresentado", ja: "発表完了", zh: "已發表" }),
+    },
+    {
+      type: "Conference",
+      year: "2026",
       title: "Surviving Traditions: An Archaeology of the Senses",
       subtitle: "Embodied Memory Transmission in Ryukyu, Taiwan Indigenous Communities, and Jeju",
-      authors: "SEMI CHOI, Minjeong Oh, Munyeong Choi",
-      venue: "ISTR 2026 15th International Conference, Lisbon, Portugal (July 14-17)",
+      authors: "SEMI CHOI · Min Jung Oh · Moon Young Choi",
+      venue:
+        "17th International Conference of the International Society for Third-Sector Research (ISTR), “Imagining the Next Generation: Strengthening the Foundations of the Third Sector” — Iscte, Lisbon, Portugal (July 14–17, 2026)",
       track: "Emerging Areas of Research and Practice in Nonprofit and Third Sector",
-      format: "Poster Presentation",
-      status: "Accepted",
+      format: t({
+        ko: "포스터 발표 — 7월 15일 10:30, Exhibition Hall (Sala de Exposições)",
+        en: "Poster presentation — 15 July, 10:30, Exhibition Hall (Sala de Exposições)",
+        pt: "Apresentação de póster — 15 de julho, 10h30, Sala de Exposições",
+        ja: "ポスター発表 — 7月15日 10:30、Exhibition Hall (Sala de Exposições)",
+        zh: "海報發表 — 7月15日 10:30，Exhibition Hall (Sala de Exposições)",
+      }),
+      status: t({ ko: "발표 완료", en: "Presented", pt: "Apresentado", ja: "発表完了", zh: "已發表" }),
     },
   ];
 

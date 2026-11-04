@@ -192,6 +192,52 @@ export default function PosterPage() {
             </div>
           </FadeIn>
 
+          {/* 발표 포스터 실물 */}
+          <FadeIn delay={0.25}>
+            <div className="bg-white rounded-2xl p-8 mb-8 shadow-[0_2px_20px_rgba(0,0,0,0.04)] border border-earth/8">
+              <h2 className="text-earth font-medium mb-1">
+                {t({ ko: "발표 포스터 (A1)", en: "Conference Poster (A1)", pt: "Póster da Conferência (A1)", ja: "発表ポスター（A1）", zh: "發表海報（A1）" })}
+              </h2>
+              <p className="text-xs text-text/50 font-light mb-5">
+                {t({
+                  ko: "제17회 ISTR 국제학술대회 · 2026년 7월 15일 10:30 · Iscte, 리스본",
+                  en: "17th ISTR International Conference · 15 July 2026, 10:30 · Iscte, Lisbon",
+                  pt: "17.ª Conferência Internacional da ISTR · 15 de julho de 2026, 10h30 · Iscte, Lisboa",
+                  ja: "第17回ISTR国際学術大会 · 2026年7月15日 10:30 · Iscte、リスボン",
+                  zh: "第17屆ISTR國際學術會議 · 2026年7月15日 10:30 · Iscte，里斯本",
+                })}
+              </p>
+              <img
+                src={t({
+                  ko: "/poster/istr2026_poster_ko.png",
+                  en: "/poster/istr2026_poster_en.png",
+                })}
+                alt={t({
+                  ko: "감각의 고고학: 생존 전통 — ISTR 2026 발표 포스터",
+                  en: "Surviving Traditions: An Archaeology of the Senses — ISTR 2026 conference poster",
+                  pt: "Surviving Traditions: An Archaeology of the Senses — póster da conferência ISTR 2026",
+                  ja: "感覚の考古学：生存する伝統 — ISTR 2026 発表ポスター",
+                  zh: "感官考古學：倖存的傳統 — ISTR 2026 發表海報",
+                })}
+                className="w-full rounded-xl border border-earth/10"
+              />
+              <div className="flex flex-wrap gap-3 mt-5 text-sm">
+                <a
+                  href="/poster/istr2026_poster_ko.pdf"
+                  className="bg-warm/60 rounded-xl px-4 py-2 text-earth hover:bg-warm transition-colors"
+                >
+                  {t({ ko: "국문 PDF 내려받기", en: "Download (Korean, PDF)", pt: "Descarregar (coreano, PDF)", ja: "韓国語版PDF", zh: "下載韓文PDF" })} ↓
+                </a>
+                <a
+                  href="/poster/istr2026_poster_en.pdf"
+                  className="bg-warm/60 rounded-xl px-4 py-2 text-earth hover:bg-warm transition-colors"
+                >
+                  {t({ ko: "영문 PDF 내려받기", en: "Download (English, PDF)", pt: "Descarregar (inglês, PDF)", ja: "英語版PDF", zh: "下載英文PDF" })} ↓
+                </a>
+              </div>
+            </div>
+          </FadeIn>
+
           {/* 더 깊이 들어가기 */}
           <FadeIn delay={0.3}>
             <div className="bg-warm/40 rounded-2xl p-8 mb-8">
